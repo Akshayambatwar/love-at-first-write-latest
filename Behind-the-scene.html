@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="Nilshree Author" content="Nilshree Damani Yelulkar"/>
+    <meta name="Author" content="Nilshree Damani Yelulkar Self Publish Author"/>
+    <meta name="Authoropod" content="Authoropod is magazine launched by Nilshree Yelulkar"/>
+    <meta name="BTS" content="BTS"/>
+    <meta name="Behind the Scene Blog By Nilshree" content="Behind the Scene Blog By Nilshree"/>
+    <meta name="inspiration" content="Inspirational Blog- Behind the Scene Blog By Nilshree"/>
+    <meta name="motivation" content="Motivation Blog- Behind the Scene Blog By Nilshree"/>
+    <meta name="journey" content="Nilshree's journey"/>
+    <meta name="becomingauthor" content="Life of Nilshree"/>
+    <meta name="maternitybreak" content="maternity break"/>
+    <meta name="rishisunak" content="rishisunak"/>
+    <meta name="failures" content="Life Failures"/>
+    <meta name="publishedauthor" content="Nilshree- Self published author"/>
+    <script id="mcjs">
+        !(function (c, h, i, m, p) {
+            (m = c.createElement(h)),
+                (p = c.getElementsByTagName(h)[0]),
+                (m.async = 1),
+                (m.src = i),
+                p.parentNode.insertBefore(m, p);
+        })(
+            document,
+            "script",
+            "https://chimpstatic.com/mcjs-connected/js/users/d6217b1e4e5267fb35c9d9be4/550b95ca651ee5aa99d3cf15a.js"
+        );
+    </script>
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/css/bootstrap.min.css" />
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap" rel="stylesheet" />
+    <!-- MDB -->
+    <link href="https://unpkg.com/tailwindcss@^1.0/dist/tailwind.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/3.6.0/mdb.min.css" rel="stylesheet" />
+    <link href="style.css" rel="stylesheet" />
+    <link href="card.css" rel="stylesheet" />
+
+    <link rel="icon" href="as1.png" type="image/icon type" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/4.3.5/css/swiper.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
+        rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"
+        rel="stylesheet" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"
+        integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo"
+        crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"
+        integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49"
+        crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js"
+        integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy"
+        crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/4.3.5/js/swiper.min.js"></script>
+    <script src="https://ajax.aspnetcdn.com/ajax/jQuery/jquery-3.3.1.min.js"></script>
+    <script src="https://cdn.firebase.com/js/client/2.2.1/firebase.js"></script>
+    <title> BTS: Behind the scenes! (2015-2022) </title>
+
+    <style>
+        .image23 {
+            margin-top: 30px;
+            height: 350px;
+            border-radius: 30px;
+            width: 350px;
+            margin-bottom: 30px;
+            margin-left: 450px;
+        }
+
+        h4 {
+            margin: 5px 20px;
+        }
+
+        span {
+            float: right;
+            margin-right: 10px;
+            font-size: 12px;
+            font-weight: 300;
+        }
+
+        hr {
+            border: 0;
+            height: 0;
+            border-top: 1px solid rgba(0, 0, 0, 0.1);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .comment-box {
+            width: 85%;
+            margin-top: 50px;
+            background: #fff;
+            padding: 5px;
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+        }
+
+        .comment-box p {
+            margin: 0 30px 15px;
+            font-weight: 300;
+            color: #333;
+            word-wrap: break-word;
+            background: #EEE;
+            padding: 5px 10px;
+        }
+
+        .header {
+            margin: 15px 20px;
+            font-size: 27px;
+            font-weight: 600;
+        }
+
+        form {
+            margin: 10px 10px 30px 10px;
+
+            color: #CCC;
+            font-weight: 300;
+        }
+
+        input[type="text"],
+        textarea {
+            margin: 5px 10px;
+            outline: none;
+            background: #efefef;
+            border: 0;
+            padding: 10px;
+        }
+
+        textarea {
+            resize: none;
+            width: 85%;
+        }
+
+
+        input[type="text"] {
+            width: 50%;
+            margin-bottom: 15px;
+        }
+
+        button {
+            font-weight: 400;
+            margin: 12px 0 0 10px;
+            border: 0;
+            color: #fff;
+            font-size: 15px;
+            background: #D3775D;
+            padding: 12px 20px 12px 20px;
+            text-decoration: none;
+            outline: none;
+            transition: all .2s ease;
+        }
+
+        button:hover {
+            background: #C15322;
+            cursor: pointer;
+
+        }
+
+
+
+
+        @media (max-width:767px) {
+            .comment-box {
+                width: 100%;
+            }
+
+            .image23 {
+
+                margin-left: 0px;
+            }
+
+            h4 {
+                margin: 5px 0px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <div class="titlebar">
+        <h1 style="font-size: 3.3rem">Love At First Write</h1>
+        <p id="live">Live - Scribble - Thrive</p>
+    </div>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <!-- Container wrapper -->
+        <div class="container-fluid">
+            <!-- Toggle button -->
+            <button class="navbar-toggler" type="button" data-mdb-toggle="collapse"
+                data-mdb-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <!-- Collapsible wrapper -->
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <!-- Navbar brand -->
+
+                <!-- Left links -->
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="books.html">Books</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog.html">Blogs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="review.html">Reviews</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About me</a>
+                    </li>
+                </ul>
+                <!-- Left links -->
+            </div>
+
+            <!-- Collapsible wrapper -->
+
+            <!-- Right elements -->
+            <div class="d-flex align-items-center">
+                <!-- Icon -->
+
+                <a class="text-reset me-3" href="https://www.facebook.com/NilshreeScribbles/">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+
+                <!-- Notifications -->
+            </div>
+            <!-- Right elements -->
+        </div>
+        <!-- Container wrapper -->
+    </nav>
+    <!-- Navbar -->
+
+    <!-- <section class="text-gray-600 body-font sec10">
+      <div class="container mx-auto flex md:flex-row flex-col items-center">
+        <div class="row">
+            <div class="col-lg-3">
+                    Akshay
+            </div>
+            <div class="col-lg-9">
+          <div
+            class="lg:flex-grow flex flex-col md:items-start md:text-left items-center text-center"
+          >
+            <h1
+              style="font-size: 60px"
+              class="title-font sm:text-4xl text-3xl font-medium text-gray-900"
+            >
+              22 things to do in 2022
+              <p class="par">10th Feb 2022</p>
+            </h1>
+          </div>
+        </div>
+        </div>
+      </div>
+      <h3 id="count">1</h3>
+      <p id="view">Views</p>
+      <a id="button"><i class="fas fa-angle-up"></i></a>
+    </section> -->
+    <div class="container mt-4 mb-3" style="background-color: rgb(247, 247, 247); border-radius: 20px">
+        <div class="row">
+            <!-- <div class="col-lg-3 mt-5 mb-3">
+                <img class="image22" src="the-troll-culture.jpeg"
+                    style="align-items: center; border-radius: 10px; margin-top: 100%" />
+            </div> -->
+            <div class="col-lg-12">
+                <h1 style="font-size: 60px" class="title-font sm:text-4xl text-3xl font-medium text-gray-900">
+                    BTS: Behind the scenes! (2015-2022)
+                    <p class="par">19th November 2022</p>
+                </h1>
+                <p class="mb-8 leading-relaxed">
+                    <!-- <b> 5 Self –care tips for stay at home parents:</b><br/> -->
+                    Recently Rishi Sunak was entitled Prime Minister of the UK, and I again remembered my favorite quote
+                    that says, <b>"Success has many fathers, Failure is an orphan!"</b> The moment this news broke out,
+                    India,
+                    Pakistan, and Kenya were on a quest to show how they are closely related to him. The same happened
+                    with many others, and I wonder, how do they feel and react to this whole situation!?
+                    <br />
+                    <br />
+
+                    <!-- <b> ASK FOR HELP WHENEVER REQUIRED: </b><br/> -->
+                    Well, as we talk about success, I am in no mood to talk about it (not because I do not have any,
+                    noteworthy one! I have grown a lot, personally!), however, I am in a mood to talk about my failures
+                    today. I embraced motherhood in May 2015. I was working till my 9th month. And after that, I took a
+                    break, which I suppose was going to be a maternity break. However, that was not the case. I had to
+                    leave my full-time, well-paying job. Initially, I did not mind, all the time used to fly away around
+                    my baby. But after 6 months, when I had almost recovered from my c-section, the baby had proper
+                    sleep cycles, I was done watching all the TV I ever wanted and I had abundant lonely time to think
+                    and ponder; that was the time that had become difficult to pass. It haunted me badly, so much so
+                    that I used to be irritated and frustrated most of the time. That phase, I assume would be a tint of
+                    post-partum depression creeping in. I had become very vulnerable and forgetful, I used to cry
+                    easily, get angry in seconds, shout for no reason, and many other things!
+                    <br />
+                    <br />
+                    One day, I sat and thought to myself, I was never like this, what has happened to me? It took more
+                    than a week to calm myself down and recollect my pieces to move ahead to do something constructive.
+                    I understood it was my loneliness and my idleness that had broken me from the inside, making me
+                    bitter. From then the zeal of doing something started. Being an engineer, I could only think of a
+                    job. I tried searching for part-time jobs. There were hardly any! Then keeping the flame of doing
+                    something alive, I made up my mind to do what came my way.
+
+                    <br />
+                    <br />
+                    Meanwhile, I was networking with people on social media. I used to see women doing business, so I
+                    shared this idea of reselling with my husband. It was a zero investment thing, he said if that is
+                    what interests you, go ahead. I started making contacts, promoting on social media, and whatnot!
+                    Earned a little money that kept me going. I did resell for around 1 year. But now the scenario had
+                    changed. I was getting orders returned and I was paying the customers through my pocket, which is
+                    not advisable in a business. So I finally decided to shut this venture down!
+                    <img class="image23" src="btsnew.png" />
+                    <br />
+                    Then started the search for "What to do now?" While I searched for a <b>work-from-home</b> option
+                    from a
+                    popular job portal, I came across two opportunities. I thought of going ahead with each one of them
+                    one-by-one. The first one was a typing project, where they were going to send us scanned pages of
+                    Novels and we had to type and send them back (so that they could upload them in form of an ebook I
+                    suppose now!) 150 pages in 15 days. I was going to get paid after I sent my 3rd set of work with all
+                    3 of them being in an accuracy range of 80% or more. This opportunity even had a deposit of 7k INR!
+                    I felt it to be genuine and gave in to it. It was very tough, but with the help of my husband, I
+                    managed to send my first set in 15 days. The next day I received an email that said my typing
+                    accuracy was 68%, so now there was no point in taking upcoming sets of work, as after doing it so
+                    carefully my accuracy was low!
+                    <br />
+
+                    <br />
+
+
+                    It was then time to pick up the second opportunity from the portal! Upon inquiring more, I learned
+                    it was a recognized e-commerce platform that was looking to cold call their previous customers to
+                    bring them back to shop with some discount vouchers. The payout was dependent on if they come back
+                    and use the discount code, also 80 calls per day was a mandatory thing! Having worked for BPO in
+                    past, I was well aware, with my current domestic responsibilities and baby I would not be able to
+                    pull it off! Hence, dropped that idea as well!
+
+                    <br />
+
+                    <br />
+                    The networking was happening on social media, had joined many communities on Facebook, and used to
+                    read all the comments on a work-from-home post to see if there could be something that would suit my
+                    requirement. But, nothing worked. Then, saw an opportunity of becoming a moderator at an all-women's
+                    community with a 10k crowd. Expressed my interest and got through. My only role there was to make
+                    engaging posts and content. Having no experience, still tried to put up motivational, recipe, and
+                    little feminist kind of posts. In a very short time, received loads of appreciation and made some
+                    really good contacts. I came across a new opportunity, a startup in the travel sector was looking
+                    for travel advisors and it was a work-from-home job. They were paying well too! So applied for it
+                    and started the training. It was 3 days of training that happened at a co-working space, got to meet
+                    new people, and made new connections. At the end of the third day, when we were explained about our
+                    commission percentage and everything, we all were pumped up and waiting for the next day to
+                    <b><i>Chapofy</i></b>
+                    the money. But a couple of hours after we returned home, we got a call from HR saying the venture is
+                    going to shut down. When, why, and how, no further explanation was provided!
+                    <br />
+                    <br />
+                    I recentred and focused on being the moderator and churning relatable content, continued doing it
+                    for two years, and could not find growth, maybe that was not my calling. After I started expressing
+                    myself, the creative ideas in me did not know the limit. To overcome all the limitations and let
+                    creativity flow seamlessly, I decided to quit that and take a break to find my calling. My son's
+                    third birthday was approaching, penned down a heartfelt poem for the same and shared it on social
+                    media. It was very well received by everyone. The true writing journey began there. I made a
+                    Facebook page where I started writing about motivation, daily incidents in life, and parenting. In a
+                    very short time, I started receiving messages that said, " Start writing a book!" And, today an
+                    author of 6 published books, laughed at this statement then! It is like the Universe conspired me to
+                    do it! But it is a very good feeling, and I find myself in a very good space!
+                    <br />
+
+                    <br />
+                    Now coming to why I talked about failures in this blog! Do not be quick to judge others' success, it
+                    did not come easy, try to research and analyze what they did differently! In my case, I can clearly
+                    say, it was <b>NOT GIVING UP</b> that worked. With every failure, there was a little disappointment that
+                    accompanied it, but the belief of IF THIS DID NOT WORK, SOMETHING ELSE WILL was also there! Like a
+                    camera focus has to be adjusted to click a clear picture, similarly, with each failure picture only
+                    became clearer for me! So every time the picture is blurry, adjust and refocus!
+
+                    I am not someone who is into self-praise but having lived and witnessed my journey makes me feel
+                    like it can be helpful to others who are seeking a ray of hope! If this story inspires even one
+                    person, I would consider the job done!
+
+
+
+
+
+                </p>
+
+            </div>
+        </div>
+        <div class="row" style="text-align: center">
+            <h3 id="count2">1</h3>
+            <p id="view2">Views</p>
+        </div>
+        <div class="container">
+            <div class="comment-box">
+                <div class="comment-form">
+                    <div class="header">Add Your Comment</div>
+                    <form action="#" onsubmit="event.preventDefault(); postComment()">
+                        <div>
+                            <input type="text" id="name" placeholder="Name" />
+                        </div>
+                        <div>
+                            <textarea id="comment" rows="3" cols="30" placeholder="Comment"></textarea>
+                        </div>
+                        <button type="submit">COMMENT</button>
+                    </form>
+                </div>
+                <div>
+                    <h4 class="header">Comments</h4>
+                    <div id="comments"></div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <link href="//cdn-images.mailchimp.com/embedcode/classic-10_7.css" rel="stylesheet" type="text/css" />
+    <style type="text/css">
+        #mc_embed_signup {
+            background: #fff;
+            clear: left;
+            font: 14px Helvetica, Arial, sans-serif;
+        }
+
+        /* Add your own Mailchimp form style overrides in your site stylesheet or in this style block.
+	   We recommend moving this block and the preceding CSS link to the HEAD of your HTML file. */
+    </style>
+    <!-- <div id="mc_embed_signup">
+        <form action="https://yahoo.us5.list-manage.com/subscribe/post?u=d6217b1e4e5267fb35c9d9be4&amp;id=e2dc36ef9c"
+            method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate"
+            target="_blank" novalidate>
+            <div id="mc_embed_signup_scroll">
+                <h2 style="
+              text-align: center;
+              font-family: 'Bellefair', serif;
+              font-size: 30px;
+            ">
+                    Join Us Today
+                </h2>
+                <p style="
+              text-align: center;
+              font-family: 'Bellefair', serif;
+              font-size: 20px;
+            ">
+                    Receive the latest posts via email
+                </p>
+                <div class="indicates-required">
+                    <span class="asterisk">*</span> indicates required
+                </div>
+                <div class="mc-field-group">
+                    <label for="mce-FNAME">First Name </label>
+                    <input type="text" value="" name="FNAME" class="" id="mce-FNAME" />
+                </div>
+                <div class="mc-field-group">
+                    <label for="mce-EMAIL">Email Address <span class="asterisk">*</span>
+                    </label>
+                    <input type="email" value="" name="EMAIL" class="required email" id="mce-EMAIL" />
+                </div>
+                <div id="mce-responses" class="clear">
+                    <div class="response" id="mce-error-response" style="display: none"></div>
+                    <div class="response" id="mce-success-response" style="display: none"></div>
+                </div>
+                
+                <div style="position: absolute; left: -5000px" aria-hidden="true">
+                    <input type="text" name="b_d6217b1e4e5267fb35c9d9be4_e2dc36ef9c" tabindex="-1" value="" />
+                </div>
+                <div class="clear">
+                    <input type="submit" value="Join Us" name="subscribe" id="mc-embedded-subscribe" class="button" />
+                </div>
+            </div>
+        </form>
+    </div> -->
+    <script type="text/javascript" src="//s3.amazonaws.com/downloads.mailchimp.com/js/mc-validate.js"></script>
+    <script type="text/javascript">
+        (function ($) {
+            window.fnames = new Array();
+            window.ftypes = new Array();
+            fnames[1] = "FNAME";
+            ftypes[1] = "text";
+            fnames[0] = "EMAIL";
+            ftypes[0] = "email";
+        })(jQuery);
+        var $mcj = jQuery.noConflict(true);
+    </script>
+    <!--End mc_embed_signup-->
+
+    <br />
+
+    <div class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 col-xs-12">
+                    <div class="first">
+                        <h4>My Skills</h4>
+                        <p>Writing</p>
+                        <p>Singing</p>
+                        <p>Drawing</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-xs-12">
+                    <div class="second">
+                        <h4>Navigate</h4>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="Books">Books</a></li>
+                            <li><a href="review.html">Reviews</a></li>
+                            <li><a href="about.html">About</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-xs-12">
+                    <div class="third">
+                        <h4>Contact</h4>
+                        <ul>
+                            <li>Nilshree Damani Yelulkar</li>
+
+                            <li><i class="far fa-envelope"></i> dnilshree@yahoo.com</li>
+
+                            <li><i class="fas fa-map-marker-alt"></i> Pune, Maharashtra</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="line"></div>
+                    <div class="second2">
+                        <a href="https://www.facebook.com/NilshreeScribbles/" target="_blank"><i
+                                class="fab fa-facebook-square fa-2x margin"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="text-center p-3" style="
+        background: linear-gradient(
+          90deg,
+          rgba(189, 233, 227, 1) 0%,
+          rgba(202, 220, 228, 0.8998949921765581) 50%
+        );
+        font-family: 'Bellefair', serif;
+        text-transform: uppercase;
+        letter-spacing: 3px;
+      ">
+        ©
+        <script>
+            document.write(new Date().getFullYear());
+        </script>
+        Copyright:
+        <a class="text-dark" href="index.html">LoveAtFirstWrite</a>
+    </div>
+    <!-- <div class="modal fade" id="exampleModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <span class="badge bg-dark" style="font-size: 12px; background-color: #ea7957!important;">New
+                        Launched</span>
+
+                    <h5 class="modal-title" id="exampleModalLabel"> Hear Me Out</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body" style="height: 300px;">
+                    <img src="HearMeOut.jpg" class="AnimeImg" style="margin-left:40px;width: 400px;" />
+
+                </div>
+                <div class="modal-footer">
+                    <a href="https://www.amazon.in/dp/B0B24XBKL7/ref=cm_sw_r_apan_GRTCW8H0WAQ369RJMGFH"
+                        class="BuyButton" style="text-decoration:none;background:black;padding: 10px;color:white;">Buy
+                        Now</a>
+                </div>
+            </div>
+        </div>
+    </div> -->
+</body>
+<!-- MDB -->
+
+<script>
+    $(document).ready(function () {
+        $("#exampleModal").modal('show');
+    });
+    $(function () {
+        $(".heart").on("click", function () {
+            $(this).toggleClass("heart-blast");
+        });
+    });
+
+    var btn = $("#button");
+
+    $(window).scroll(function () {
+        if ($(window).scrollTop() > 300) {
+            btn.addClass("show");
+        } else {
+            btn.removeClass("show");
+        }
+    });
+
+    btn.on("click", function (e) {
+        e.preventDefault();
+        $("html, body").animate({ scrollTop: 0 }, "300");
+    });
+
+    const countEl = document.getElementById("count2");
+
+    updateVisitCount();
+
+    function updateVisitCount() {
+        fetch
+              ("https://api.countapi.xyz/update/btsnew/bts/?amount=1")
+            .then((res) => res.json())
+            .then((res) => {
+                countEl.innerHTML = res.value;
+            });
+    }
+
+
+    var ref = new Firebase("https://lafw-comments-default-rtdb.firebaseio.com/bts");
+
+    // Thanks to https://gist.github.com/hurjas/2660489#file-timestamp-js-L26
+    function timeStamp() {
+        var now = new Date();
+        var date = [now.getMonth() + 1, now.getDate(), now.getFullYear()];
+        var time = [now.getHours(), now.getMinutes()];
+        var suffix = (time[0] < 12) ? "AM" : "PM";
+        time[0] = (time[0] < 12) ? time[0] : time[0] - 12;
+
+        for (var i = 1; i < 3; i++) {
+            if (time[i] < 10) {
+                time[i] = "0" + time[i];
+            }
+        }
+
+        return date.join("/") + ", " + time.join(":") + " " + suffix;
+    }
+
+    function postComment() {
+        var name = document.getElementById("name").value,
+            comment = document.getElementById("comment").value,
+            time = timeStamp();
+
+        if (name && comment) {
+            ref.push({
+                name: name,
+                comment: comment,
+                time: time
+            });
+        }
+
+        document.getElementById("name").value = '';
+        document.getElementById("comment").value = '';
+    }
+
+    ref.on("child_added", function (snapshot) {
+        var comment = snapshot.val();
+        addComment(comment.name, comment.comment, comment.time);
+    });
+
+    function addComment(name, comment, timeStamp) {
+        var comments = document.getElementById("comments");
+        comments.innerHTML = "<hr><h4>" + name + " says<span>" + timeStamp + "</span></h4><p>" + comment + "</p>" + comments.innerHTML;
+    }
+
+
+
+</script>
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/3.6.0/mdb.min.js"></script>
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
+
+</html>

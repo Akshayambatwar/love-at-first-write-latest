@@ -1,0 +1,56 @@
+
+$accent: linear-gradient(
+    90deg, rgba(189,233,227,1) 0%, rgba(202,220,228,0.8998949921765581) 50%);;
+$accent-2: #bea8da;
+$font: #28262c;
+$white: linear-gradient(
+    90deg, rgba(189,233,227,1) 0%, rgba(202,220,228,0.8998949921765581) 50%);
+
+
+
+
+
+
+.container1 {
+    display: flex;
+   
+    flex-wrap: wrap;
+   
+}
+
+.card1,
+.card--two {
+    background-color: $accent;
+    color: $white;
+    width: 25rem;
+    
+    padding: 1rem;
+    border-radius: 0.5rem;
+
+    display: flex;
+    flex-direction: column;
+
+    &--two {
+        justify-content: space-between;
+    }
+
+    &__content {
+        flex: 1;
+    }
+
+    &__btn {
+        border: none;
+        outline: none;
+        color: $white;
+        background-color: $accent-2;
+        margin-top: 2rem;
+        padding: 0.8rem 1.6rem;
+        border-radius: 0.5rem;
+        cursor: pointer;
+    }
+}
+
+.card__content img{
+    border-radius: 30px;
+    border: 12px solid rgb(255, 254, 254);
+}

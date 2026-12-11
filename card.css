@@ -1,0 +1,45 @@
+.container1 {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.card1,
+.card--two {
+  background-color: linear-gradient(90deg, #bde9e3 0%, rgba(202, 220, 228, 0.8998949922) 50%);
+  color: linear-gradient(90deg, #bde9e3 0%, rgba(202, 220, 228, 0.8998949922) 50%);
+  width: 25rem;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  display: flex;
+  flex-direction: column;
+}
+.card1--two,
+.card--two--two {
+  justify-content: space-between;
+}
+.card1__content,
+.card--two__content {
+  flex: 1;
+}
+.card1__btn,
+.card--two__btn {
+  border: none;
+  outline: none;
+  color: linear-gradient(90deg, #bde9e3 0%, rgba(202, 220, 228, 0.8998949922) 50%);
+  background-color: #bea8da;
+  margin-top: 2rem;
+  padding: 0.8rem 1.6rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+.card__content img {
+  border-radius: 30px;
+  border: 12px solid #fffefe;
+}/*# sourceMappingURL=card.css.map */
+
+@media only screen and (max-width: 570px) {
+ .AnimeImg{
+   margin-left: 0px !important;
+ }
+}
