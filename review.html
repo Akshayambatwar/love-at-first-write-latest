@@ -1,1041 +1,1301 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Font Awesome -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css" rel="stylesheet" />
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap" rel="stylesheet" />
-    <!-- MDB -->
-
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/3.6.0/mdb.min.css" rel="stylesheet" />
-    <link href="style.css" rel="stylesheet" />
-    <link href="review.css" rel="stylesheet" />
-    <link rel="icon" href="as1.png" type="image/icon type">
-    <title>Reviews</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reviews — Love At First Write by Nilshree</title>
+    <meta name="description" content="Notes from readers, book lovers, and community members across the country.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Reviews — Love At First Write by Nilshree">
+  <meta property="og:description" content="Notes from readers, book lovers, and community members across the country.">
+  <meta property="og:image" content="https://loveatfirstwrite.in/the-music-makers.png">
+  <link rel="icon" href="as1.png" type="image/png">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C88A78',
+        'light-primary': '#883B29',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#A6523E',
+        'light-secondary': '#7F5449',
+        'light-surface': '#FFF8F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0ED',
+        'light-surface-container': '#FBEAE7',
+        'light-on-surface': '#221A18',
+        'light-on-surface-variant': '#55433E',
+        'light-outline-variant': '#DBC1BB',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', fontWeight: '500' }],
+        'body-lg': ['18px', { lineHeight: '28px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: { 'state-change': '150ms' },
+    },
+  },
+};
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,500;0,600;1,400;1,500&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
 </head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-screen flex flex-col antialiased">
 
-<body>
-    <!-- Navbar -->
-    <div class="titlebar">
-        <h1 style="font-size: 3.3rem;">Love At First Write</h1>
-        <p id="live">Live - Scribble - Thrive</p>
-
+  <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-2.5 group shrink-0">
+        <img src="loveatfirstwritelogo.png" alt="Love At First Write" class="h-12 w-auto object-contain">
+      </a>
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-6">
+        <a href="index.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary pb-1 transition-colors duration-state-change">Home</a>
+        <a href="books.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary pb-1 transition-colors duration-state-change">Books</a>
+        <a href="blog.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary pb-1 transition-colors duration-state-change">Blog</a>
+        <a href="Stories-by-nilshree.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary pb-1 transition-colors duration-state-change">Stories</a>
+        <a href="gallery.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary pb-1 transition-colors duration-state-change">Gallery</a>
+        <a href="review.html" aria-current="page" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary pb-1 transition-colors duration-state-change">Reviews</a>
+        <a href="Featured.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary pb-1 transition-colors duration-state-change">Featured</a>
+        <a href="about.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary pb-1 transition-colors duration-state-change">About Me</a>
+      </nav>
+      <div class="flex items-center gap-3 shrink-0">
+        <a href="about.html" class="hidden sm:inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+          <span class="font-label text-label-lg">Read My Story</span>
+        </a>
+        <button id="mobile-menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface">
+          <span class="material-symbols-outlined text-[20px]">menu</span>
+        </button>
+      </div>
     </div>
-    <nav class="navbar navbar-expand-lg navbar-light bg-light">
-        <!-- Container wrapper -->
-        <div class="container-fluid">
-            <!-- Toggle button -->
-            <button class="navbar-toggler" type="button" data-mdb-toggle="collapse"
-                data-mdb-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-                aria-label="Toggle navigation">
-                <i class="fas fa-bars"></i>
-            </button>
+    <div id="mobile-nav-drawer" hidden class="lg:hidden border-t border-light-outline-variant bg-light-surface-container-low px-6 py-5">
+      <nav aria-label="Mobile navigation" class="flex flex-col gap-3">
+        <a href="index.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1.5">Home</a>
+        <a href="books.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1.5">Books</a>
+        <a href="blog.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1.5">Blog</a>
+        <a href="Stories-by-nilshree.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1.5">Stories</a>
+        <a href="gallery.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1.5">Gallery</a>
+        <a href="review.html" aria-current="page" class="font-label text-label-lg text-light-primary py-1.5">Reviews</a>
+        <a href="Featured.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1.5">Featured</a>
+        <a href="about.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1.5">About Me</a>
+      </nav>
+    </div>
+  </header>
 
-            <!-- Collapsible wrapper -->
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <!-- Navbar brand -->
-
-                <!-- Left links -->
-                <ul class="navbar-nav me-auto mb-2 mb-lg-0 ">
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="books.html">Books</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="blog.html">Blogs</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="review.html">Reviews</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="gallery.html">Gallery</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="Featured.html">Featured</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="Stories-by-nilshree.html">Stories&nbsp;<span class="badge bg-dark"
-                                style="font-size: 12px; background-color: #ea7957!important;">New</span></a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="about.html">About me</a>
-                    </li>
-                </ul>
-                <!-- Left links -->
-            </div>
-            <!-- Collapsible wrapper -->
-
-            <!-- Right elements -->
-            <div class="d-flex align-items-center">
-
-
-                <!-- Icon -->
-
-                <a class="text-reset me-3" href="https://www.facebook.com/NilshreeScribbles/">
-                    <i class="fab fa-facebook-f"></i>
-                </a>
-
-
-                <!-- Notifications -->
-
-            </div>
-            <!-- Right elements -->
-        </div>
-        <!-- Container wrapper -->
-    </nav>
-    <!-- Navbar -->
-
-
-    <div class="container mt-3 mb-3">
-        <div class="row">
-            <div class="col-md-6">
-                <div class="w-[300px] rounded-md border">
-                    <img src="BookReviewsForNilshreeBooks.png" alt="BookReview"
-                        class="h-[200px] w-full rounded-md object-cover" />
-                    <div class="p-4">
-                        <h6 class="text-lg font-semibold h-[70px] " style="height: 15vh;">Nilshree has published 6 books and managed to garner a few
-                            readers! Here is what they have to say about her books. </h6>
-                        <!-- <p class="mt-1 text-sm text-gray-600">
-                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Excepturi,
-                            debitis?
-                        </p> -->
-                        <a href="Book-reviews-received-for-nilshree's-book.html" type="button"
-                            class="mt-8 rounded-md bg-black px-3 py-2 text-sm font-semibold text-white shadow-sm hover:bg-black/80 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-black">
-                            Read More
-                        </a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-6">
-                <div class="w-[300px] rounded-md border">
-                    <img src="Bookreviewbynilshree.png" alt="BookReview" class="h-[200px] w-full rounded-md object-cover" />
-                    <div class="p-4">
-                        <h6 class="text-lg font-semibold h-[70px] " style="height: 15vh;">Amidst her busy schedule, Nilshree manages to read books as
-                            she considers it as her moral responsibility to support her fellow authors. Here is what she
-                            has to say about the books she has read!</h6>
-                        <!-- <p class="mt-1 text-sm text-gray-600">
-                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Excepturi,
-                            debitis?
-                        </p> -->
-                        <a href="Book-read-and-reviewed-by-nilshree.html" type="button"
-                            class="mt-8 rounded-md bg-black px-3 py-2 text-sm font-semibold text-white shadow-sm hover:bg-black/80 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-black">
-                            Read More
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-        </div>
+  <main class="flex-1 max-w-6xl mx-auto w-full px-6 py-12 md:py-16">
+    <div class="max-w-2xl flex flex-col gap-3 mb-12">
+      <span class="font-label text-label-md text-light-primary uppercase tracking-widest">Reader Reflections</span>
+      <h1 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance">Reviews</h1>
+      <p class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+        Notes from readers, book lovers, and community members across the country.
+      </p>
     </div>
 
-    <!-- <section class="section-medium section-arrow--bottom-center section-arrow-primary-color bg-primary ">
-        <div class="container ">
-            <div class="row">
-                <div class="col-md-12 text-white text-center">
-                    <h2 class="section-title "> What Others Say About Us</h2>
-                    <p class="section-sub-title" style="font-family: 'Bellefair', serif; font-size: 25px; ">
-                        Being a new bee, words of appreciation are precious
-                        <br> they are driving fuel to continue the journey of penning down thoughts...
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <section class="section-primary t-bordered" style="background: linear-gradient( 
-  90deg, rgba(189,233,227,1) 0%, rgba(202,220,228,0.8998949921765581) 50%);">
-        <div class="container">
-            <div class="row testimonial-three testimonial-three--col-three">
-                <div class="col-md-4 testimonial-three-col">
-                    <div class="testimonial-inner">
-                        <div class="testimonial-image" itemprop="image">
-                            <img width="180" height="180" src="https://bootdey.com/img/Content/avatar/avatar3.png">
-                        </div>
-                        <div class="testimonial-content">
-                            <p>
-                                So fluid and insightful. I liked how little objects have been portrayed with little life
-                                lessons and how the author has kept it all concised yet interesting.
-                            </p>
-                        </div>
-                        <div class="testimonial-meta">
-                            <strong class="testimonial-name" itemprop="name">SachBan</strong>
-
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-4 testimonial-three-col">
-                    <div class="testimonial-inner">
-                        <div class="testimonial-image" itemprop="image">
-                            <img width="180" height="180" src="https://bootdey.com/img/Content/avatar/avatar2.png">
-                        </div>
-
-                        <div class="testimonial-content">
-                            <p>
-                                A must read for all! Insightful, interesting and relatable. Author has done a wonderful
-                                job. Look forward to more such interesting reads in future... Keep it up
-                            </p>
-                        </div>
-
-                        <div class="testimonial-meta">
-                            <strong class="testimonial-name" itemprop="name">Amazon Customer</strong>
-
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-4 testimonial-three-col">
-                    <div class="testimonial-inner">
-                        <div class="testimonial-image" itemprop="image">
-                            <img width="180" height="180" src="https://bootdey.com/img/Content/avatar/avatar3.png">
-                        </div>
-                        <div class="testimonial-content">
-                            <p>
-                                This book teaches you how everything around teaches you.
-                                So keenly the author has observed and penned down her imaginations. Must read book.
-                            </p>
-                        </div>
-                        <div class="testimonial-meta">
-                            <strong class="testimonial-name" itemprop="name"> Seenu Jain</strong>
-
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-4 testimonial-three-col">
-                    <div class="testimonial-inner">
-                        <div class="testimonial-image" itemprop="image">
-                            <img width="180" height="180" src="https://cdn-icons-png.flaticon.com/512/921/921089.png">
-                        </div>
-
-                        <div class="testimonial-content">
-                            <p>
-                                "It is better to light a candle than to curse the darkness." - Eleanor Roosevelt.
-
-                                Do you ever think you can get inspiration from
-
-                                any object or everything around you, even from
-
-                                a candle or a Rubik cube?
-
-                                This book gives a very optimistic approach to
-
-                                saw natural elements or different objects, and
-
-                                it tells us how we can learn from them.
-
-                                This book changes my perspective to look at these materialistic things and gives me a
-                                fresh direction to move forward in life. Nilshree explained very beautifully what we can
-                                learn from nature and objects around us. This simple yet practical approach helps us
-                                deal with the daily problems of life. This book can be read by anyone irrespective
-
-                                of age and teaches us some life lessons along
-
-                                the way.
-
-                                Thank you so much Nilshree Damani Yelulkar for sharing your book with me, just love it.
-                            </p>
-                        </div>
-
-                        <div class="testimonial-meta">
-                            <strong class="testimonial-name" itemprop="name">Dipali Gupta</strong>
-
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-4 testimonial-three-col">
-                    <div class="testimonial-inner">
-                        <div class="testimonial-image" itemprop="image">
-                            <img width="180" height="180" src="https://bootdey.com/img/Content/avatar/avatar5.png">
-                        </div>
-                        <div class="testimonial-content">
-                            <p>
-                                Finally, finished reading it last night and I'm Superrr Impressed!! It was exceptionally
-                                well-written & created many interesting perspectives on the subject and on things around
-                                us that we see everyday, but don't tend to give a deep thought of what it can actually
-                                portray. 50+ Thoughts for the day...
-
-                                I particularly liked the fact that it was an objective look that you penned across. I
-                                would like to Congratulate you and Thank you for both a well researched and well-written
-                                article across each subject.
-
-                                Wishing you all the very best and will for sure
-
-                                spread the word for reach and highly
-
-                                recommend for folks to grab a copy!!! Its
-
-                                something that one shudnt miss!!!
-                            </p>
-                        </div>
-                        <div class="testimonial-meta">
-                            <strong class="testimonial-name" itemprop="name">Nitin</strong>
-
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-4 testimonial-three-col">
-                    <div class="testimonial-inner">
-                        <div class="testimonial-image" itemprop="image">
-                            <img width="180" height="180" src="https://cdn-icons-png.flaticon.com/512/949/949677.png">
-                        </div>
-
-                        <div class="testimonial-content">
-                            <p>
-                                Nilshree Damani Yelulkar I have read your book Object+If=I
-
-                                It was engrossing right from the start.So beautifully you have taken nature, objects
-                                games as examples from where we can learn and develop our thinking skills. From the
-                                bottom of my heart kudos to your creativity and writing skills. A must read for
-                                everyone. Honored that you gave me your 1st hard copy. Will treasure this and use it for
-                                my workshops as examples for learners. Just loved the book and enjoyed reading. I'm
-                                going to read it again so much more to learn and understand. Keep writing. More power to
-                                you.
-                            </p>
-                        </div>
-
-                        <div class="testimonial-meta">
-                            <strong class="testimonial-name" itemprop="name">Meenakshi Ahuja</strong>
-
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 testimonial-three-col">
-                    <div class="testimonial-inner">
-                        <div class="testimonial-image" itemprop="image">
-                            <img width="180" height="180" src="https://cdn-icons-png.flaticon.com/512/949/949644.png">
-                        </div>
-
-                        <div class="testimonial-content">
-                            <p>
-                                Nilshree Damani Yelulkar Thanks for this sending me your wonderful book. I thoroughly
-                                enjoyed reading each and every page of this book. It was so informative imparting us
-                                some major lessons in our life. You have defined and tried to cover each and
-
-                                every object and the lessons that we should
-
-                                learn and teach our kids too..
-
-                                Shweta Arora and News Shuttle-Newspaper For Kids for hosting this wonderful contest and
-                                I was extremely excited when I won this...
-                            </p>
-                        </div>
-
-                        <div class="testimonial-meta">
-                            <strong class="testimonial-name" itemprop="name">Jigna Malvankar</strong>
-
-                        </div>
-
-
-                    </div>
-                </div>
-
-                <div class="col-md-4 testimonial-three-col">
-                    <div class="testimonial-inner">
-                        <div class="testimonial-image" itemprop="image">
-                            <img width="180" height="180" src="https://cdn-icons-png.flaticon.com/512/949/949675.png">
-                        </div>
-
-                        <div class="testimonial-content">
-                            <p>
-                                A new subject and the way to write is very simple. A lightweight book that speaks about
-                                how we are connected to this world and the world that is connected to us. A great book
-                                written by my friend Nilashree. First of all, best wishes for this success and may you
-                                be inspired to write more.
-
-                                This book has a total of 53 points to which we can connect ourselves to ourselves and
-                                every element around us. Nature is made up of the five Mahabhutas and we, too, have
-                                found this balance of nature well here. We all live under one roof but our behavior,
-                                thoughts, opinion, eating, drinking, struggle to live, aspirations are all different but
-                                still
-
-                                we are one..
-
-                                No matter how many troubles come in life, a man keeps on doing his work. The one who
-                                believes in his own opinion and work always wins. Nilashree has made an effort to tell
-                                many
-
-                                such positive things in a different way.
-
-                                There are many things around us but if you
-
-                                read this book you will definitely get a new
-
-                                dimension of looking at them. Even radio,
-                            </p>
-                        </div>
-                        <div class="testimonial-meta">
-                            <strong class="testimonial-name" itemprop="name">Deepali Joshi</strong>
-
-                        </div>
-
-
-                    </div>
-                </div>
-
-                <div class="col-md-4 testimonial-three-col">
-                    <div class="testimonial-inner">
-                        <div class="testimonial-image" itemprop="image">
-                            <img width="180" height="180" src="https://cdn-icons-png.flaticon.com/512/921/921023.png">
-                        </div>
-
-                        <div class="testimonial-content">
-                            <p>
-                                My review goes to Nilshree Damani Yelulkar for her book "Object+lf=1"
-
-                                It is such an amazing book. Small little everyday things we look at can be so inspiring.
-                                After reading this book I have gained a new perspective all together. Now whenever I
-                                look at any object near me I keep wondering what exactly is this object trying to tell
-                                me. Also the vocabulary used for writing this amazing piece is so reader friendly that
-                                even children can read it and understand it.
-
-                                And once I finished the book, my mom in law picked it up just to see what I was reading
-                                for so many days and now for past half an hour she is glued to the book.
-                            </p>
-                        </div>
-
-                        <div class="testimonial-meta">
-                            <strong class="testimonial-name" itemprop="name">Sweta Ratnapal</strong>
-
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-4 testimonial-three-col">
-                    <div class="testimonial-inner">
-                        <div class="testimonial-image" itemprop="image">
-                            <img width="180" height="180" src="https://bootdey.com/img/Content/avatar/avatar1.png">
-                        </div>
-                        <div class="testimonial-content">
-                            <p>
-                                Loved it.. You would expect if 27 females write a book, it would be feminist. But it's
-                                not. I liked how the author has tried to bring life to the lost art of writing letters.
-                                Some letters are emotional though some are simply funny. Worth giving a read. Especially
-                                I would suggest parents to make their children read this. Good for their emotional
-                                growth and vocabulary.
-                            </p>
-                        </div>
-                        <div class="testimonial-meta">
-                            <strong class="testimonial-name" itemprop="name">SachBan</strong>
-
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-4 testimonial-three-col">
-                    <div class="testimonial-inner">
-                        <div class="testimonial-image" itemprop="image">
-                            <img width="180" height="180" src="https://cdn-icons-png.flaticon.com/512/949/949635.png">
-                        </div>
-
-                        <div class="testimonial-content">
-                            <p>
-                                This is a not just a collection of letters, but a bouquet of emotions that every reader
-                                can relate to. I enjoyed reading each one of them because all are so unique, vivid,
-                                varied, and vibrant in emotions. Highly recommended and a must-read for every one.
-                            </p>
-                        </div>
-
-                        <div class="testimonial-meta">
-                            <strong class="testimonial-name" itemprop="name">Debolina Coomar</strong>
-
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-4 testimonial-three-col">
-                    <div class="testimonial-inner">
-                        <div class="testimonial-image" itemprop="image">
-                            <img width="180" height="180" src="https://cdn-icons-png.flaticon.com/512/3048/3048122.png">
-                        </div>
-                        <div class="testimonial-content">
-                            <p>
-                                Awesome collection of unsent emotions packed together as a single book.. must read in
-                                todayz scenario to bring back the life to letters and our emotions..... I was melted
-                                with every single letter and each speaks about a unsent thank you. . Unsent sorry...
-                                unsent happiness.. unsent anger... unsent frustration ! Overall it is a delight to every
-                                reader..!!!
-                            </p>
-                        </div>
-                        <div class="testimonial-meta">
-                            <strong class="testimonial-name" itemprop="name">Dr Abinaya Vijayakumar</strong>
-
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-4 testimonial-three-col">
-                    <div class="testimonial-inner">
-                        <div class="testimonial-image" itemprop="image">
-                            <img width="180" height="180" src="https://cdn-icons-png.flaticon.com/512/145/145867.png">
-                        </div>
-                        <div class="testimonial-content">
-                            <p>
-                                27 women, 27 letters, 27 emotions that resonate with each of us. This book is a treasure
-                                trove of beautifully penned letters by 27 strong inspiring women from different walks of
-                                life. It’s a whirlwind of emotions. It will make you cry, it will make you laugh, it
-                                will make you ponder, it will send you to fantasy land, it will give you all the feels,
-                                it will fill you with pride! This anthology is a must have and will surely inculcate in
-                                you the desire to write a letter, an art long lost forgotten!
-                            </p>
-                        </div>
-                        <div class="testimonial-meta">
-                            <strong class="testimonial-name" itemprop="name">Viegas</strong>
-
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-4 testimonial-three-col">
-                    <div class="testimonial-inner">
-                        <div class="testimonial-image" itemprop="image">
-                            <img width="180" height="180" src="https://cdn-icons-png.flaticon.com/512/1864/1864593.png">
-                        </div>
-
-                        <div class="testimonial-content">
-                            <p>
-                                A formal insight into the world of women, their dreams, aspirations and the silent
-                                sufferings..very well penned by the writers..
-                                One person found this helpful
-                            </p>
-                        </div>
-
-                        <div class="testimonial-meta">
-                            <strong class="testimonial-name" itemprop="name">Shoeb khan</strong>
-
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-4 testimonial-three-col">
-                    <div class="testimonial-inner">
-                        <div class="testimonial-image" itemprop="image">
-                            <img width="180" height="180" src="https://cdn-icons-png.flaticon.com/512/4128/4128176.png">
-                        </div>
-                        <div class="testimonial-content">
-                            <p>
-                                I can't even gauge the secrets women keep with them. These letters showed the different
-                                angle of life. We must read this book to understand what our Mom , sister, wife is going
-                                through and can we help them by little change in us?
-                            </p>
-                        </div>
-                        <div class="testimonial-meta">
-                            <strong class="testimonial-name" itemprop="name">Mohit Kalani</strong>
-
-                        </div>
-                    </div>
-                </div>
-
-
-                <div class="col-md-4 testimonial-three-col">
-                    <div class="testimonial-inner">
-                        <div class="testimonial-image" itemprop="image">
-                            <img width="180" height="180" src="https://bootdey.com/img/Content/avatar/avatar3.png">
-                        </div>
-                        <div class="testimonial-content">
-                            <p>
-                                An incredible collection of heartfelt letters, intimate and touching... surely relatable
-                                to each one of us..
-                                Kudos Girls.... way to go!!! ❤
-                            </p>
-                        </div>
-                        <div class="testimonial-meta">
-                            <strong class="testimonial-name" itemprop="name">Pallavi Hoshing</strong>
-
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-4 testimonial-three-col">
-                    <div class="testimonial-inner">
-                        <div class="testimonial-image" itemprop="image">
-                            <img width="180" height="180" src="https://cdn-icons-png.flaticon.com/512/4082/4082503.png">
-                        </div>
-
-                        <div class="testimonial-content">
-                            <p>
-                                Awesome creativity with flawless emotions and expression every letter has its own
-                                importance and have something unique to learn.....Best wishes to all the authors👍👍👍👍
-                            </p>
-                        </div>
-
-                        <div class="testimonial-meta">
-                            <strong class="testimonial-name" itemprop="name">Subham Sharma</strong>
-
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-4 testimonial-three-col">
-                    <div class="testimonial-inner">
-                        <div class="testimonial-image" itemprop="image">
-                            <img width="180" height="180" src="https://cdn-icons-png.flaticon.com/512/4139/4139970.png">
-                        </div>
-                        <div class="testimonial-content">
-                            <p>
-                                It was good book.will be able relate dew incidences to our lives. true facts and humerus
-                                also.read it and enjoy
-                            </p>
-                        </div>
-                        <div class="testimonial-meta">
-                            <strong class="testimonial-name" itemprop="name">Amazon Customer</strong>
-
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-4 testimonial-three-col">
-                    <div class="testimonial-inner">
-                        <div class="testimonial-image" itemprop="image">
-                            <img width="180" height="180" src="https://bootdey.com/img/Content/avatar/avatar1.png">
-                        </div>
-                        <div class="testimonial-content">
-                            <p>
-                                Beautiful and mesmerizing collection of letters...enjoyed reading with my wife..Worth a
-                                read.
-                            </p>
-                        </div>
-                        <div class="testimonial-meta">
-                            <strong class="testimonial-name" itemprop="name">Amazon Customer</strong>
-
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-4 testimonial-three-col">
-                    <div class="testimonial-inner">
-                        <div class="testimonial-image" itemprop="image">
-                            <img width="180" height="180" src="https://cdn-icons-png.flaticon.com/512/4139/4139981.png">
-                        </div>
-
-                        <div class="testimonial-content">
-                            <p>
-                                Authors have penned down emotions in a beautiful way that u feel that connect after
-                                reading it.
-                                Kudos to all budding authors..Women in power!!
-                            </p>
-                        </div>
-
-                        <div class="testimonial-meta">
-                            <strong class="testimonial-name" itemprop="name">Amazon Customer</strong>
-
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-4 testimonial-three-col">
-                    <div class="testimonial-inner">
-                        <div class="testimonial-image" itemprop="image">
-                            <img width="180" height="180" src="https://bootdey.com/img/Content/avatar/avatar1.png">
-                        </div>
-                        <div class="testimonial-content">
-                            <p>
-                                Beautiful collection of Letter !!
-                            </p>
-                        </div>
-                        <div class="testimonial-meta">
-                            <strong class="testimonial-name" itemprop="name">Amazon Customer</strong>
-
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-4 testimonial-three-col">
-                    <div class="testimonial-inner">
-                        <div class="testimonial-image" itemprop="image">
-                            <img width="180" height="180" src="https://cdn-icons-png.flaticon.com/512/2922/2922561.png">
-                        </div>
-                        <div class="testimonial-content">
-                            <p>
-                                Just when we thought SMS and emojis have taken over our lives, there comes a book to
-                                bring up the old world charm of writing and recieving letters to your desks. An
-                                intriguing collection of 27 letters written for the sheer purpose of entertainment, this
-                                book is for anyone who loves to deep dive into emotions, nostalgia, romance, fiction,
-                                imagination, fierce love and what not. Imagine a plethora of genres weaved into
-                                personalised letters. Doesn't it give you chills to have a peek into someone's unsent
-                                letters? Buy it for sheer pelasure.
-                            </p>
-                        </div>
-                        <div class="testimonial-meta">
-                            <strong class="testimonial-name" itemprop="name">Simran jeet singh</strong>
-
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-4 testimonial-three-col">
-                    <div class="testimonial-inner">
-                        <div class="testimonial-image" itemprop="image">
-                            <img width="180" height="180" src="https://cdn-icons-png.flaticon.com/512/2922/2922725.png">
-                        </div>
-
-                        <div class="testimonial-content">
-                            <p>
-                                This book brings back the art of penning down one's emotions, takes you back in time
-                                when the postman's cycle tring was a beautiful sound just like today's message ping.
-                                Reading this makes us feel that there are some things that shouldn't be left unsaid...
-                                So go ahead, pick up your pen and write your heart out! ❤️
-                            </p>
-                        </div>
-
-                        <div class="testimonial-meta">
-                            <strong class="testimonial-name" itemprop="name">Keerthana Naidu</strong>
-
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-4 testimonial-three-col">
-                    <div class="testimonial-inner">
-                        <div class="testimonial-image" itemprop="image">
-                            <img width="180" height="180" src="https://bootdey.com/img/Content/avatar/avatar1.png">
-                        </div>
-                        <div class="testimonial-content">
-                            <p>
-                                Amazing anthology created by all the 27 female authors where the emotions are weaved
-                                together in a single book.
-                                They are relatable to us; there are facts giving us insights, nostalgic moments, love
-                                etc.
-                                Awesome book & I highly recommend everyone to read it
-                            </p>
-                        </div>
-                        <div class="testimonial-meta">
-                            <strong class="testimonial-name" itemprop="name">Yash</strong>
-
-                        </div>
-                    </div>
-                </div>
-
-
-                <div class="col-md-4 testimonial-three-col">
-                    <div class="testimonial-inner">
-                        <div class="testimonial-image" itemprop="image">
-                            <img width="180" height="180" src="https://cdn-icons-png.flaticon.com/512/921/921009.png">
-                        </div>
-                        <div class="testimonial-content">
-                            <p>
-                                Beautifully written ...mesmerizing collection of unsent letters ...this book will
-                                certainly take you back to the roots and make you sit down and write a letter ( just
-                                like good old days).
-                            </p>
-                        </div>
-                        <div class="testimonial-meta">
-                            <strong class="testimonial-name" itemprop="name"> Gursheen</strong>
-
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-4 testimonial-three-col">
-                    <div class="testimonial-inner">
-                        <div class="testimonial-image" itemprop="image">
-                            <img width="180" height="180" src="https://cdn-icons-png.flaticon.com/512/4329/4329447.png">
-                        </div>
-
-                        <div class="testimonial-content">
-                            <p>
-                                An Absolutely beautiful bouquet of letters! Made me nostalgic and pick up a pen to write
-                                for my loved ones!
-                            </p>
-                        </div>
-
-                        <div class="testimonial-meta">
-                            <strong class="testimonial-name" itemprop="name"> Rupam</strong>
-
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-4 testimonial-three-col">
-                    <div class="testimonial-inner">
-                        <div class="testimonial-image" itemprop="image">
-                            <img width="180" height="180" src="https://cdn-icons-png.flaticon.com/512/3180/3180569.png">
-                        </div>
-                        <div class="testimonial-content">
-                            <p>
-                                It's an amazing journey....and so heart warming... Pages after pages you find yourself
-                                tangled in the world of these gold spun words .....These are just not letters..These are
-                                heartfelt emotions.
-                            </p>
-                        </div>
-                        <div class="testimonial-meta">
-                            <strong class="testimonial-name" itemprop="name"> Mubina Hussain</strong>
-
-                        </div>
-                    </div>
-                </div>
-
-
-                <div class="col-md-4 testimonial-three-col">
-                    <div class="testimonial-inner">
-                        <div class="testimonial-image" itemprop="image">
-                            <img width="180" height="180" src="https://cdn-icons-png.flaticon.com/512/3362/3362093.png">
-                        </div>
-                        <div class="testimonial-content">
-                            <p>
-                                This book is a magic woven into letters of all emotions! It has rekindled the lost art
-                                of writing letters ! It will touch the deepest core of your bosom with love and bliss !
-                                Each letter is beautiful and has a message for you ! Best part it will appeal to all age
-                                groups ! Must read
-                            </p>
-                        </div>
-                        <div class="testimonial-meta">
-                            <strong class="testimonial-name" itemprop="name"> Rekha chopra</strong>
-
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-4 testimonial-three-col">
-                    <div class="testimonial-inner">
-                        <div class="testimonial-image" itemprop="image">
-                            <img width="180" height="180" src="https://cdn-icons-png.flaticon.com/512/2922/2922510.png">
-                        </div>
-
-                        <div class="testimonial-content">
-                            <p>
-                                Very interesting read. Different writers provide a very unique blend of fascinating
-                                concepts and stories. Definitely worth reading suitable for everyone.
-                            </p>
-                        </div>
-
-                        <div class="testimonial-meta">
-                            <strong class="testimonial-name" itemprop="name"> Sayan Maji</strong>
-
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-4 testimonial-three-col">
-                    <div class="testimonial-inner">
-                        <div class="testimonial-image" itemprop="image">
-                            <img width="180" height="180" src="https://bootdey.com/img/Content/avatar/avatar3.png">
-                        </div>
-                        <div class="testimonial-content">
-                            <p>
-                                A book of heartfelt letters. Must have in your library. There is something in it for
-                                everyone. Do get yourself a copy and yes, send the letter to that someone you have been
-                                wanting to 😊
-                            </p>
-                        </div>
-                        <div class="testimonial-meta">
-                            <strong class="testimonial-name" itemprop="name"> Amazon Customer</strong>
-
-                        </div>
-                    </div>
-                </div>
-
-
-                <div class="col-md-4 testimonial-three-col">
-                    <div class="testimonial-inner">
-                        <div class="testimonial-image" itemprop="image">
-                            <img width="180" height="180" src="https://cdn-icons-png.flaticon.com/512/145/145862.png">
-                        </div>
-                        <div class="testimonial-content">
-                            <p>
-                                Those 27 beautifully penned but unsent letters r with a lot of emotions attached!!
-                                Enjoyed reading them all. It’s a captivating debut n well-written. 👍😍👌
-                                Worth reading them again n again! ❤️❤️❤️
-                            </p>
-                        </div>
-                        <div class="testimonial-meta">
-                            <strong class="testimonial-name" itemprop="name"> Ashwini M.</strong>
-
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-4 testimonial-three-col">
-                    <div class="testimonial-inner">
-                        <div class="testimonial-image" itemprop="image">
-                            <img width="180" height="180" src="https://cdn-icons-png.flaticon.com/512/949/949666.png">
-                        </div>
-
-                        <div class="testimonial-content">
-                            <p>
-                                Very thoughtful....... Totally relatable to everyone's life..... It's a nice collection
-                                of heartfelt emotions, feeling and experience........ Very touching stories.......
-                            </p>
-                        </div>
-
-                        <div class="testimonial-meta">
-                            <strong class="testimonial-name" itemprop="name"> Neha</strong>
-
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-4 testimonial-three-col">
-                    <div class="testimonial-inner">
-                        <div class="testimonial-image" itemprop="image">
-                            <img width="180" height="180"
-                                src="https://img-premium.flaticon.com/png/512/2202/premium/2202112.png?token=exp=1632043537~hmac=2bebd46174ad39ac8b881d05dccf513c">
-                        </div>
-                        <div class="testimonial-content">
-                            <p>
-                                I loved this book..Awesome Content😍😘
-                                This book will pick that emotion from every mind.. Must Read.
-                                STAMPED,SEALED BUT UNSENT😍
-                                Kudos🤘🏼
-                            </p>
-                        </div>
-                        <div class="testimonial-meta">
-                            <strong class="testimonial-name" itemprop="name"> Akshay</strong>
-
-                        </div>
-                    </div>
-                </div>
-
-
-
-                <div class="col-md-4 testimonial-three-col">
-                    <div class="testimonial-inner">
-                        <div class="testimonial-image" itemprop="image">
-                            <img width="180" height="180" src="https://cdn-icons-png.flaticon.com/512/949/949675.png">
-                        </div>
-                        <div class="testimonial-content">
-                            <p>
-                                The book has 27 beautiful letters that comprise of different colors of emotion. Must
-                                read this anthology to feel different aspects of feelings.
-                            </p>
-                        </div>
-                        <div class="testimonial-meta">
-                            <strong class="testimonial-name" itemprop="name"> Ishwari</strong>
-
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-4 testimonial-three-col">
-                    <div class="testimonial-inner">
-                        <div class="testimonial-image" itemprop="image">
-                            <img width="180" height="180" src="https://cdn-icons-png.flaticon.com/512/949/949676.png">
-                        </div>
-
-                        <div class="testimonial-content">
-                            <p>
-                                Wonderful rendition...nice to read...really worth to read. After a long time am reading
-                                a nice book. Expecting more books like this.
-                            </p>
-                        </div>
-
-                        <div class="testimonial-meta">
-                            <strong class="testimonial-name" itemprop="name"> Aishwarya Mohan</strong>
-
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-4 testimonial-three-col">
-                    <div class="testimonial-inner">
-                        <div class="testimonial-image" itemprop="image">
-                            <img width="180" height="180" src="https://cdn-icons-png.flaticon.com/512/53/53176.png">
-                        </div>
-                        <div class="testimonial-content">
-                            <p>
-                                This was amazing! Letters of hope and letters of love... Letters to Enid Blyton and
-                                Letters to parents children, this book is a true bouquet of emotions! Loved many, but my
-                                fav was the letter by 18year old Akshita, wise beyond her years. Loved it!
-                            </p>
-                        </div>
-                        <div class="testimonial-meta">
-                            <strong class="testimonial-name" itemprop="name"> JankiRavani</strong>
-
-                        </div>
-                    </div>
-                </div>
-
-
-
-            </div>
-        </div>
-    </section> -->
-
-
-
-    <div class="footer">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-4 col-xs-12">
-                    <div class="first">
-                        <h4>My Skills</h4>
-                        <p> Writing</p>
-                        <p> Singing</p>
-                        <p> Drawing</p>
-
-                    </div>
-                </div>
-
-                <div class="col-md-4 col-xs-12">
-                    <div class="second">
-                        <h4> Navigate</h4>
-                        <ul>
-                            <li><a href="index.html">Home</a></li>
-                            <li><a href="Books">Books</a></li>
-                            <li><a href="review.html">Reviews</a></li>
-                            <li><a href="about.html">About</a></li>
-
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="col-md-4 col-xs-12">
-                    <div class="third">
-                        <h4> Contact</h4>
-                        <ul>
-                            <li>Nilshree Damani Yelulkar </li>
-
-
-
-                            <li><i class="far fa-envelope"></i> dnilshree@yahoo.com</li>
-
-
-
-                            <li><i class="fas fa-map-marker-alt"></i> Pune, Maharashtra </li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <div class="line"></div>
-                    <div class="second2">
-                        <a href="https://www.facebook.com/NilshreeScribbles/" target="_blank"><i
-                                class="fab fa-facebook-square fa-2x margin"></i></a>
-
-
-                    </div>
-
-                </div>
-            </div>
-        </div>
+        <div class="flex flex-wrap items-center gap-2 pb-8 mb-8 border-b border-light-outline-variant" role="tablist">
+      <button type="button" onclick="switchReviewTab('received')" id="tab-received" class="px-5 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change">Reviews for Nilshree's Books</button>
+      <button type="button" onclick="switchReviewTab('written')" id="tab-written" class="px-5 py-2.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">Books Reviewed by Nilshree</button>
     </div>
 
-    <div class="text-center p-3" style=" background: linear-gradient(
-        90deg, rgba(189,233,227,1) 0%, rgba(202,220,228,0.8998949921765581) 50%);font-family: 'Bellefair', serif;
-      text-transform: uppercase; letter-spacing: 3px">
-        ©
-        <script>document.write(new Date().getFullYear())</script> Copyright
-        <a class="text-dark" href="index.html">LoveAtFirstWrite</a>
+    <div id="panel-received" class="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-headline italic text-headline-sm text-light-on-surface text-pretty">“Live - Scribble - Thrive”</p>
+        </div>
+        <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+          <span class="font-label text-label-lg text-light-on-surface">SachBan</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Nilshree's Books</span>
+        </footer>
+      </article>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-headline italic text-headline-sm text-light-on-surface text-pretty">“A must read for all! Insightful, interesting and relatable. Author has done a wonderful job. Look forward to more such interesting reads in future... Keep it up”</p>
+        </div>
+        <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+          <span class="font-label text-label-lg text-light-on-surface">Amazon Customer</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Nilshree's Books</span>
+        </footer>
+      </article>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-headline italic text-headline-sm text-light-on-surface text-pretty">“This book teaches you how everything around teaches you. So keenly the author has observed and penned down her imaginations. Must read book.”</p>
+        </div>
+        <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+          <span class="font-label text-label-lg text-light-on-surface">Seenu Jain</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Nilshree's Books</span>
+        </footer>
+      </article>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-headline italic text-headline-sm text-light-on-surface text-pretty">“&quot;It is better to light a candle than to curse the darkness.&quot; - Eleanor Roosevelt. Do you ever think you can get inspiration from any object or everything around you, even from a candle or a Rubik cube? This book gives a very optimistic approach to saw natural elements or different objects, and it tells us how we can learn from them. This book changes my perspective to look at these materialistic things and gives me a fresh direction to move forward in life. Nilshree explained very beautifully what we can learn from nature and objects around us. This simple yet practical approach helps us deal with the daily problems of life. This book can be read by anyone irrespective of age and teaches us some life lessons along the way. Thank you so much Nilshree Damani Yelulkar for sharing your book with me, just love it.”</p>
+        </div>
+        <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+          <span class="font-label text-label-lg text-light-on-surface">Dipali Gupta</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Nilshree's Books</span>
+        </footer>
+      </article>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-headline italic text-headline-sm text-light-on-surface text-pretty">“Finally, finished reading it last night and I&#x27;m Superrr Impressed!! It was exceptionally well-written &amp; created many interesting perspectives on the subject and on things around us that we see everyday, but don&#x27;t tend to give a deep thought of what it can actually portray. 50+ Thoughts for the day... I particularly liked the fact that it was an objective look that you penned across. I would like to Congratulate you and Thank you for both a well researched and well-written article across each subject. Wishing you all the very best and will for sure spread the word for reach and highly recommend for folks to grab a copy!!! Its something that one shudnt miss!!!”</p>
+        </div>
+        <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+          <span class="font-label text-label-lg text-light-on-surface">Nitin</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Nilshree's Books</span>
+        </footer>
+      </article>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-headline italic text-headline-sm text-light-on-surface text-pretty">“Nilshree Damani Yelulkar I have read your book Object+If=I It was engrossing right from the start.So beautifully you have taken nature, objects games as examples from where we can learn and develop our thinking skills. From the bottom of my heart kudos to your creativity and writing skills. A must read for everyone. Honored that you gave me your 1st hard copy. Will treasure this and use it for my workshops as examples for learners. Just loved the book and enjoyed reading. I&#x27;m going to read it again so much more to learn and understand. Keep writing. More power to you.”</p>
+        </div>
+        <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+          <span class="font-label text-label-lg text-light-on-surface">Meenakshi Ahuja</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Nilshree's Books</span>
+        </footer>
+      </article>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-headline italic text-headline-sm text-light-on-surface text-pretty">“Nilshree Damani Yelulkar Thanks for this sending me your wonderful book. I thoroughly enjoyed reading each and every page of this book. It was so informative imparting us some major lessons in our life. You have defined and tried to cover each and every object and the lessons that we should learn and teach our kids too.. Shweta Arora and News Shuttle-Newspaper For Kids for hosting this wonderful contest and I was extremely excited when I won this...”</p>
+        </div>
+        <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+          <span class="font-label text-label-lg text-light-on-surface">Jigna Malvankar</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Nilshree's Books</span>
+        </footer>
+      </article>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-headline italic text-headline-sm text-light-on-surface text-pretty">“A new subject and the way to write is very simple. A lightweight book that speaks about how we are connected to this world and the world that is connected to us. A great book written by my friend Nilashree. First of all, best wishes for this success and may you be inspired to write more. This book has a total of 53 points to which we can connect ourselves to ourselves and every element around us. Nature is made up of the five Mahabhutas and we, too, have found this balance of nature well here. We all live under one roof but our behavior, thoughts, opinion, eating, drinking, struggle to live, aspirations are all different but still we are one.. No matter how many troubles come in life, a man keeps on doing his work. The one who believes in his own opinion and work always wins. Nilashree has made an effort to tell many such positive things in a different way. There are many things around us but if you read this book you will definitely get a new dimension of looking at them. Even radio,”</p>
+        </div>
+        <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+          <span class="font-label text-label-lg text-light-on-surface">Deepali Joshi</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Nilshree's Books</span>
+        </footer>
+      </article>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-headline italic text-headline-sm text-light-on-surface text-pretty">“My review goes to Nilshree Damani Yelulkar for her book &quot;Object+lf=1&quot; It is such an amazing book. Small little everyday things we look at can be so inspiring. After reading this book I have gained a new perspective all together. Now whenever I look at any object near me I keep wondering what exactly is this object trying to tell me. Also the vocabulary used for writing this amazing piece is so reader friendly that even children can read it and understand it. And once I finished the book, my mom in law picked it up just to see what I was reading for so many days and now for past half an hour she is glued to the book.”</p>
+        </div>
+        <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+          <span class="font-label text-label-lg text-light-on-surface">Sweta Ratnapal</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Nilshree's Books</span>
+        </footer>
+      </article>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-headline italic text-headline-sm text-light-on-surface text-pretty">“Loved it.. You would expect if 27 females write a book, it would be feminist. But it&#x27;s not. I liked how the author has tried to bring life to the lost art of writing letters. Some letters are emotional though some are simply funny. Worth giving a read. Especially I would suggest parents to make their children read this. Good for their emotional growth and vocabulary.”</p>
+        </div>
+        <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+          <span class="font-label text-label-lg text-light-on-surface">SachBan</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Nilshree's Books</span>
+        </footer>
+      </article>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-headline italic text-headline-sm text-light-on-surface text-pretty">“This is a not just a collection of letters, but a bouquet of emotions that every reader can relate to. I enjoyed reading each one of them because all are so unique, vivid, varied, and vibrant in emotions. Highly recommended and a must-read for every one.”</p>
+        </div>
+        <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+          <span class="font-label text-label-lg text-light-on-surface">Debolina Coomar</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Nilshree's Books</span>
+        </footer>
+      </article>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-headline italic text-headline-sm text-light-on-surface text-pretty">“Awesome collection of unsent emotions packed together as a single book.. must read in todayz scenario to bring back the life to letters and our emotions..... I was melted with every single letter and each speaks about a unsent thank you. . Unsent sorry... unsent happiness.. unsent anger... unsent frustration ! Overall it is a delight to every reader..!!!”</p>
+        </div>
+        <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+          <span class="font-label text-label-lg text-light-on-surface">Dr Abinaya Vijayakumar</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Nilshree's Books</span>
+        </footer>
+      </article>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-headline italic text-headline-sm text-light-on-surface text-pretty">“27 women, 27 letters, 27 emotions that resonate with each of us. This book is a treasure trove of beautifully penned letters by 27 strong inspiring women from different walks of life. It’s a whirlwind of emotions. It will make you cry, it will make you laugh, it will make you ponder, it will send you to fantasy land, it will give you all the feels, it will fill you with pride! This anthology is a must have and will surely inculcate in you the desire to write a letter, an art long lost forgotten!”</p>
+        </div>
+        <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+          <span class="font-label text-label-lg text-light-on-surface">Viegas</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Nilshree's Books</span>
+        </footer>
+      </article>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-headline italic text-headline-sm text-light-on-surface text-pretty">“A formal insight into the world of women, their dreams, aspirations and the silent sufferings..very well penned by the writers.. One person found this helpful”</p>
+        </div>
+        <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+          <span class="font-label text-label-lg text-light-on-surface">Shoeb khan</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Nilshree's Books</span>
+        </footer>
+      </article>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-headline italic text-headline-sm text-light-on-surface text-pretty">“I can&#x27;t even gauge the secrets women keep with them. These letters showed the different angle of life. We must read this book to understand what our Mom , sister, wife is going through and can we help them by little change in us?”</p>
+        </div>
+        <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+          <span class="font-label text-label-lg text-light-on-surface">Mohit Kalani</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Nilshree's Books</span>
+        </footer>
+      </article>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-headline italic text-headline-sm text-light-on-surface text-pretty">“An incredible collection of heartfelt letters, intimate and touching... surely relatable to each one of us.. Kudos Girls.... way to go!!! ❤”</p>
+        </div>
+        <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+          <span class="font-label text-label-lg text-light-on-surface">Pallavi Hoshing</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Nilshree's Books</span>
+        </footer>
+      </article>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-headline italic text-headline-sm text-light-on-surface text-pretty">“Awesome creativity with flawless emotions and expression every letter has its own importance and have something unique to learn.....Best wishes to all the authors👍👍👍👍”</p>
+        </div>
+        <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+          <span class="font-label text-label-lg text-light-on-surface">Subham Sharma</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Nilshree's Books</span>
+        </footer>
+      </article>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-headline italic text-headline-sm text-light-on-surface text-pretty">“It was good book.will be able relate dew incidences to our lives. true facts and humerus also.read it and enjoy”</p>
+        </div>
+        <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+          <span class="font-label text-label-lg text-light-on-surface">Amazon Customer</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Nilshree's Books</span>
+        </footer>
+      </article>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-headline italic text-headline-sm text-light-on-surface text-pretty">“Beautiful and mesmerizing collection of letters...enjoyed reading with my wife..Worth a read.”</p>
+        </div>
+        <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+          <span class="font-label text-label-lg text-light-on-surface">Amazon Customer</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Nilshree's Books</span>
+        </footer>
+      </article>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-headline italic text-headline-sm text-light-on-surface text-pretty">“Authors have penned down emotions in a beautiful way that u feel that connect after reading it. Kudos to all budding authors..Women in power!!”</p>
+        </div>
+        <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+          <span class="font-label text-label-lg text-light-on-surface">Amazon Customer</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Nilshree's Books</span>
+        </footer>
+      </article>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-headline italic text-headline-sm text-light-on-surface text-pretty">“Beautiful collection of Letter !!”</p>
+        </div>
+        <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+          <span class="font-label text-label-lg text-light-on-surface">Amazon Customer</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Nilshree's Books</span>
+        </footer>
+      </article>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-headline italic text-headline-sm text-light-on-surface text-pretty">“Just when we thought SMS and emojis have taken over our lives, there comes a book to bring up the old world charm of writing and recieving letters to your desks. An intriguing collection of 27 letters written for the sheer purpose of entertainment, this book is for anyone who loves to deep dive into emotions, nostalgia, romance, fiction, imagination, fierce love and what not. Imagine a plethora of genres weaved into personalised letters. Doesn&#x27;t it give you chills to have a peek into someone&#x27;s unsent letters? Buy it for sheer pelasure.”</p>
+        </div>
+        <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+          <span class="font-label text-label-lg text-light-on-surface">Simran jeet singh</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Nilshree's Books</span>
+        </footer>
+      </article>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-headline italic text-headline-sm text-light-on-surface text-pretty">“This book brings back the art of penning down one&#x27;s emotions, takes you back in time when the postman&#x27;s cycle tring was a beautiful sound just like today&#x27;s message ping. Reading this makes us feel that there are some things that shouldn&#x27;t be left unsaid... So go ahead, pick up your pen and write your heart out! ❤️”</p>
+        </div>
+        <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+          <span class="font-label text-label-lg text-light-on-surface">Keerthana Naidu</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Nilshree's Books</span>
+        </footer>
+      </article>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-headline italic text-headline-sm text-light-on-surface text-pretty">“Amazing anthology created by all the 27 female authors where the emotions are weaved together in a single book. They are relatable to us; there are facts giving us insights, nostalgic moments, love etc. Awesome book &amp; I highly recommend everyone to read it”</p>
+        </div>
+        <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+          <span class="font-label text-label-lg text-light-on-surface">Yash</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Nilshree's Books</span>
+        </footer>
+      </article>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-headline italic text-headline-sm text-light-on-surface text-pretty">“Beautifully written ...mesmerizing collection of unsent letters ...this book will certainly take you back to the roots and make you sit down and write a letter ( just like good old days).”</p>
+        </div>
+        <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+          <span class="font-label text-label-lg text-light-on-surface">Gursheen</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Nilshree's Books</span>
+        </footer>
+      </article>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-headline italic text-headline-sm text-light-on-surface text-pretty">“An Absolutely beautiful bouquet of letters! Made me nostalgic and pick up a pen to write for my loved ones!”</p>
+        </div>
+        <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+          <span class="font-label text-label-lg text-light-on-surface">Rupam</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Nilshree's Books</span>
+        </footer>
+      </article>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-headline italic text-headline-sm text-light-on-surface text-pretty">“It&#x27;s an amazing journey....and so heart warming... Pages after pages you find yourself tangled in the world of these gold spun words .....These are just not letters..These are heartfelt emotions.”</p>
+        </div>
+        <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+          <span class="font-label text-label-lg text-light-on-surface">Mubina Hussain</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Nilshree's Books</span>
+        </footer>
+      </article>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-headline italic text-headline-sm text-light-on-surface text-pretty">“This book is a magic woven into letters of all emotions! It has rekindled the lost art of writing letters ! It will touch the deepest core of your bosom with love and bliss ! Each letter is beautiful and has a message for you ! Best part it will appeal to all age groups ! Must read”</p>
+        </div>
+        <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+          <span class="font-label text-label-lg text-light-on-surface">Rekha chopra</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Nilshree's Books</span>
+        </footer>
+      </article>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-headline italic text-headline-sm text-light-on-surface text-pretty">“Very interesting read. Different writers provide a very unique blend of fascinating concepts and stories. Definitely worth reading suitable for everyone.”</p>
+        </div>
+        <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+          <span class="font-label text-label-lg text-light-on-surface">Sayan Maji</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Nilshree's Books</span>
+        </footer>
+      </article>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-headline italic text-headline-sm text-light-on-surface text-pretty">“A book of heartfelt letters. Must have in your library. There is something in it for everyone. Do get yourself a copy and yes, send the letter to that someone you have been wanting to 😊”</p>
+        </div>
+        <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+          <span class="font-label text-label-lg text-light-on-surface">Amazon Customer</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Nilshree's Books</span>
+        </footer>
+      </article>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-headline italic text-headline-sm text-light-on-surface text-pretty">“Those 27 beautifully penned but unsent letters r with a lot of emotions attached!! Enjoyed reading them all. It’s a captivating debut n well-written. 👍😍👌 Worth reading them again n again! ❤️❤️❤️”</p>
+        </div>
+        <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+          <span class="font-label text-label-lg text-light-on-surface">Ashwini M.</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Nilshree's Books</span>
+        </footer>
+      </article>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-headline italic text-headline-sm text-light-on-surface text-pretty">“Very thoughtful....... Totally relatable to everyone&#x27;s life..... It&#x27;s a nice collection of heartfelt emotions, feeling and experience........ Very touching stories.......”</p>
+        </div>
+        <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+          <span class="font-label text-label-lg text-light-on-surface">Neha</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Nilshree's Books</span>
+        </footer>
+      </article>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-headline italic text-headline-sm text-light-on-surface text-pretty">“I loved this book..Awesome Content😍😘 This book will pick that emotion from every mind.. Must Read. STAMPED,SEALED BUT UNSENT😍 Kudos🤘🏼”</p>
+        </div>
+        <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+          <span class="font-label text-label-lg text-light-on-surface">Akshay</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Nilshree's Books</span>
+        </footer>
+      </article>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-headline italic text-headline-sm text-light-on-surface text-pretty">“The book has 27 beautiful letters that comprise of different colors of emotion. Must read this anthology to feel different aspects of feelings.”</p>
+        </div>
+        <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+          <span class="font-label text-label-lg text-light-on-surface">Ishwari</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Nilshree's Books</span>
+        </footer>
+      </article>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-headline italic text-headline-sm text-light-on-surface text-pretty">“Wonderful rendition...nice to read...really worth to read. After a long time am reading a nice book. Expecting more books like this.”</p>
+        </div>
+        <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+          <span class="font-label text-label-lg text-light-on-surface">Aishwarya Mohan</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Nilshree's Books</span>
+        </footer>
+      </article>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-headline italic text-headline-sm text-light-on-surface text-pretty">“This was amazing! Letters of hope and letters of love... Letters to Enid Blyton and Letters to parents children, this book is a true bouquet of emotions! Loved many, but my fav was the letter by 18year old Akshita, wise beyond her years. Loved it!”</p>
+        </div>
+        <footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+          <span class="font-label text-label-lg text-light-on-surface">JankiRavani</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Nilshree's Books</span>
+        </footer>
+      </article>
     </div>
 
+    <div id="panel-written" hidden class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+      <a href="the-music-makers.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="the-music-makers.png" alt="The Music Makers" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">17th August 2026</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">The Music Makers</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">The Music Makers by classical vocalist and author Rohini Paranjpe Sathe is a poignant, emotion-driven family saga centered on the world of Indian clas...</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="songs-of-a-barbers-tuesday.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="songs-of-a-barbers-tuesday.png" alt="Songs of a Barber&#x27;s Tuesday" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">4th August 2026</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">Songs of a Barber&#x27;s Tuesday</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Author’s strength lies in turning mundane interactions—a debate over cricket, a complaint about the heat, or the awkward silence in a barber&#x27;s chair—i...</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="shivaji-and-the-mystery-of-bhawani-sword.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="shivaji-and-the-mystery-of-bhawani-sword.png" alt="Shivaji and the Mystery of Bhawani Sword" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">25th July 2026</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">Shivaji and the Mystery of Bhawani Sword</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">The story opens at Raigad Fort in 1674, just days before Chhatrapati Shivaji Maharaj&#x27;s historic coronation. The fortress is buzzing with celebration, ...</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="psycho-path.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="psycho-path.png" alt="Psycho Path" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">25th July 2026</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">Psycho Path</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Are Monsters Born or Created? This is the thought-provoking question that lingers after you finish reading the book, and it is also a central theme wi...</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="colony-diaries.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="colony-diaries.png" alt="Colony Diaries" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">25th July 2026</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">Colony Diaries</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">I know I would be repeating this for the umpteenth time, but I read a meme that said, “If there is a place that represents the ’90s, I will take my ki...</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="jagannath-stories-of-faith-and-devotion.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="jagannath-stories-of-faith-and-devotion.png" alt="Jagannath Stories of Faith &amp; Devotion" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">25th July 2026</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">Jagannath Stories of Faith &amp; Devotion</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Jagannath is a non-fiction spiritual collection that explores the hidden myths, chronicles, and deep-seated devotion surrounding the beloved deity of ...</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="inked-inheritance.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="inked-inheritance.png" alt="Inked Inheritance" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">25th July 2026</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">Inked Inheritance</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">The last time I wrote about this book, I had read only 8 stories. Today I am returning after finishing reading. All the stories so thoughtfully penned...</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="build-it.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="build-it.png" alt="Build It" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">16th May 2026</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">Build It</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">In the crowded genre of founder memoirs and business strategy guides, books often suffer from retrospective bias—sanitizing the chaos of early-stage s...</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="the-creators-confession.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="the-creators-confession.png" alt="The Creator&#x27;s Confession" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">2nd November 2025</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">The Creator&#x27;s Confession</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">We have reached a point where we now have a trusted group of friends where we share our content plans, discuss collaborations, and suggest to each oth...</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="tales-from-moonlit-hearts.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="tales-from-moonlit-hearts.png" alt="Tales From Moonlit Hearts" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">1st November 2025</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">Tales From Moonlit Hearts</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">I read this book in 2023 but forgot to share my experience of reading it; hence, I thought, &quot;Better late than never!&quot; So, here I am! &quot;Tales from Moonl...</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="parenting-unplugged.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="parenting-unplugged.png" alt="Parenting Unplugged" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">31th October 2025</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">Parenting Unplugged</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">You may be expecting it to be a regular parenting book that provides gyaan about parenting, let me tell you, you are wrong. &quot;Parenting Unplugged&quot; by L...</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="poby-and-polly.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="poby-and-polly.png" alt="Poby &amp; Polly" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">30th October 2025</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">Poby &amp; Polly</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Sharing another book that belongs to children&#x27;s literature, a genre that rarely disappoints! I downloaded Polly &amp; Poby as part of Authoropod Ebook Car...</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="my-jeans-fit-well-and-the-ice-cream-didnt-melt.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="my-jeans-fit-well-and-the-ice-cream-didnt-melt.png" alt="My Jeans Fit Well &amp; The Ice-Cream Didn&#x27;t Melt" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">29th October 2025</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">My Jeans Fit Well &amp; The Ice-Cream Didn&#x27;t Melt</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">For personal reasons, do you ever transform your daily grind into something quirky? Maybe to make a tense situation lighter? Or to normalize some bitt...</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="the-wall-friends-club.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="the-wall-friends-club.png" alt="The Wall Friends Club" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">28th October 2025</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">The Wall Friends Club</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">The world needs more children&#x27;s literature to get us back to basics. Adulting is a trap we all fall into, where we forget the importance of kindness, ...</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="navapashanam.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="Navapashanam.png" alt="Navapashanam" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">27th October 2025</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">Navapashanam</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">&quot;Navapasham&quot; by Nitya Neelakantan is an interesting blend, and we at Fabulous Four&#x27;s Instagram Live discussion came to the conclusion that it is a myt...</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="12-years-my-messed-up-love-story.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="12-years-my-messed-up-love-story.png" alt="12 years - my messed-up love story" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">26th October 2025</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">12 years - my messed-up love story</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">12 years - my messed-up love story, Chetan Bhagat&#x27;s latest release, was in talks after its teaser had been released. I did pick up the book out of cur...</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="a-place-in-this-world.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="a-place-in-this-world.png" alt="A Place in this world" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">25th October 2025</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">A Place in this world</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">&quot;A Place in This World&quot; by Richa Telang is a moving contemporary novel that explores grief, personal growth, modern family dynamics, and the search fo...</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="the-glitch-in-our-stars.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="the-glitch-in-our-stars.png" alt="The Glitch in our Stars" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">24th October 2025</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">The Glitch in our Stars</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">&quot;The Glitch in Our Stars&quot; by Divya Iyer is a contemporary novella that explores the delicate and crucial realities of digital connection and love in t...</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="girls-who-stray.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="Girlswhostray.png" alt="Girls who stray" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">31st July 2025</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">Girls who stray</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">In her searing, sardonic debut, Girls Who Stray, Anisha Lalwani delivers a novel that is part psychological thriller, part coming-of-age tragedy, and ...</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="behind-closed-doors.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="BehindClosedDoors.png" alt="Behind Closed Doors" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">31st July 2025</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">Behind Closed Doors</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Behind Closed Doors &quot;The darkest places in hell are reserved for those who maintain their neutrality in times of moral crisis.&quot; The book begins with t...</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="a-mind-bending-psycho-thriller.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="a-mind-bending-psycho-thriller.png" alt="A mind-bending psycho-thriller!" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">25th June 2025</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">A mind-bending psycho-thriller!</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">A mind-bending psycho-thriller! Before you judge me for my review let me warn you this is the first psycho-thriller book I have read.</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="Intersteller-MegaChef.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="Interstellarmegechecf.png" alt="Intersteller MegaChef" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">12th Feb 2025</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">Intersteller MegaChef</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">&quot;Interstellar MegaChef&quot; is a delicious and unique blend of sci-fi, culinary innovation, and high-stakes competition. This book transports its reader t...</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="A-Little-Bit-of-Love.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="A-Little-Bit-of-Love.jpg" alt="A Little Bit of Love" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">24th Dec 2024</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">A Little Bit of Love</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">They were destined to meet, after all! Afrah and Sadiq. As the title leaves an obvious hint, it is a love story an unconventional couple. You may have...</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="Not-Before-You.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="Not-before-you.png" alt="Not Before You" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">24th Dec 2024</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">Not Before You</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">&quot;She is the single parent of a child with mental and physical disabilities. What is her worst dear? That she will go before her child.&quot;</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="Book-Review-Embraces-In-Ink.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="Embrace.PNG" alt="Book Review - Embraces In Ink" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">14th Dec 2024</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">Book Review - Embraces In Ink</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Do you ever sit idle and ponder upon things or people that you have or don&#x27;t have (for good!) in your life? Honestly, I never did it before. However, ...</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="Book-Review-Windchimes-by-the-Sea.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="wind.PNG" alt="Book Review - Windchimes by the Sea" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">14th Dec 2024</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">Book Review - Windchimes by the Sea</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Just finished reading this beauty by Beetashok Chatterjee. Frankly, this one picked up pace for me after the third story. Like in love, they say violi...</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="Book-Review-Cricket-Post-Covid.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="Cricket.PNG" alt="Book Review - Cricket Post Covid" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">14th Dec 2024</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">Book Review - Cricket Post Covid</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">We need good starters before our main meals, right? Tomorrow marks the beginning of the Border Gavaskar trophy and hence I picked up &quot;Cricket post COV...</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="Book-review-In-Our-Stories-We-Live.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="Inourstorieswelive.png" alt="Book review - In Our Stories, We Live" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">11th Dec 2024</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">Book review - In Our Stories, We Live</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">&quot;In Our Stories, We Live&quot; is Nikita Shah&#x27;s second book, however seems to be way more promising than that. In this book, she takes her readers through ...</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="Book-review-Heartstrings-and-Harmonies.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="Heartstrings-and-Harmonies.jpg" alt="Book Reveiw - Heartstrings and Harmonies" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">5th Dec 2024</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">Book Reveiw - Heartstrings and Harmonies</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">क्या पता हम में हैं कहानी या हैं कहानी में हम! When an author puts in so much effort to build a synergy between music and her stories, a reviewer shou...</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="Book-review-night-at-medical-campus.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="night-at-medical-campus.jpg" alt="Book Reveiw - Night At The Medical Campus" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">7th Nov 2024</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">Book Reveiw - Night At The Medical Campus</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Disclaimer: Keep in mind, this is the review of a horror book by a weak hearted person, the bravehearts may find it over the board. But it is an hones...</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="Book-Review-Bhimas-Ladle.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="Bhima&#x27;s-Ladle.jpg" alt="Book Reveiw - Bhima&#x27;s Ladle" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">21st Oct 2024</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">Book Reveiw - Bhima&#x27;s Ladle</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">I received this book through the @penmancybooknook book review program just before I decided to nap in my ME TIME. But I had to change my plan, becaus...</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="Book-Review-A-Whimsical-Journey-Through-the-Mind-of-Maria.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="A-Whimsical-Journey.jpg" alt="Book Reveiw -A Whimsical Journey Through the Mind of Maria" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">18th Oct 2024</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">Book Reveiw -A Whimsical Journey Through the Mind of Maria</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Blurb: (As on Book) Following the death of her grandfather, Maria has stopped speaking - not because she can&#x27;t, but because she doesn&#x27;t want to.</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="Book-Reveiw-My-Name-is-Cinnamon.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="Book-Reveiw-My-Name-is-Cinnamon.jpg" alt="Book Reveiw -My Name is Cinnamon" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">10th Oct 2024</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">Book Reveiw -My Name is Cinnamon</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">&quot;The most important thing is not to stop questioning. Curiosity has its reason for existing&quot; - Albert Einstein. A curious boy, whose name is Cinnamon,...</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="Book-Review-The-Fabulous-Mum-Of-Champion-Valley.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="TheFabulousMumOfChampionValley.png" alt="Book Review - The Fabulous Mums Of Champion Valley." loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">27th Aug 2024</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">Book Review - The Fabulous Mums Of Champion Valley.</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">&quot;To all the mums out there,&quot; &quot;The Fabulous Mums Of Champion Valley&quot; by Zareen Khan got me at the first line. The blurb already mentions, &quot;riotous romp...</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="Book-Review-Birthing-Me-Memoirs-of-a-Transwoman.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="BirthingMe.jpg" alt="Birthing Me : Memoirs of a Transwoman" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">13th June 2024</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">Birthing Me : Memoirs of a Transwoman</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">The joy inches a level high when you get to know someone you know is looking to write a book, seek your help and accomplish it against all odds! &quot;Birt...</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="Book-Review-Echoes-Of-The-Past-Untold-Stories-Resurfaced.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="echoes.jpg" alt="Echoes Of The Past: Untold Stories Resurfaced" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">10th June 2024</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">Echoes Of The Past: Untold Stories Resurfaced</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Book Title - Echoes Of The Past: Untold Stories Resurfaced Author - Paulomi Babre Given thriller any day, I would not pick it up, the weak-hearted per...</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="Book-Review-The-Mysterious-Creepers-of-Pinewoods-and-Other-Stories.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="the-mysterious.jpg" alt="The Mysterious Creepers of Pinewoods and Other Stories" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">29th May 2024</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">The Mysterious Creepers of Pinewoods and Other Stories</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">&quot;The Mysterious Creepers of Pinewood and Other Stories&quot; by Amita Samant is a collection of 5 stories that go well for adults equally, I would say. Bec...</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="Book-Review-Grandma-in-the-Stars.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="grandmaa.jpg" alt="Book Review : Grandma in the Stars" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">20th May 2024</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">Book Review : Grandma in the Stars</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">As the title indicates, it talks about the death and loss of a family member. Author Sneha Sharma has chosen a subtle way of expressing and talking ab...</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+      <a href="Book-Review-Spilled-it-again.html" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+        <img src="bookreviewspilleditagain.png" alt="Book Review : Spilled It Again" loading="lazy" class="w-full aspect-video object-contain bg-light-surface-container-low">
+        <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Book Review</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">01st Feb 2024</span>
+            </header>
+            <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">Book Review : Spilled It Again</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">&quot;Poetry is ordinary language raised to the Nth power. Poetry is boned with ideas, nerved and blooded with emotions, all held together by the delicate,...</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary">Read review →</span>
+        </div>
+      </a>
+    </div>
+  </main>
 
+  <footer class="bg-light-surface-container-low border-t border-light-outline-variant mt-auto">
+    <div class="max-w-6xl mx-auto px-6 py-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+      <div class="flex flex-col gap-2">
+        <a href="index.html" class="inline-flex items-center">
+          <img src="loveatfirstwritelogo.png" alt="Love At First Write" class="h-12 w-auto object-contain">
+        </a>
+        <p class="font-body text-body-sm text-light-on-surface-variant">Stories, essays, and quiet letters by Nilshree Damani Yelulkar.</p>
+      </div>
+      <nav aria-label="Footer navigation" class="flex flex-wrap items-center gap-x-6 gap-y-2">
+        <a href="index.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Home</a>
+        <a href="books.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Books</a>
+        <a href="blog.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Blog</a>
+        <a href="Stories-by-nilshree.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Stories</a>
+        <a href="gallery.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Gallery</a>
+        <a href="review.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Reviews</a>
+        <a href="Featured.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Featured</a>
+        <a href="about.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">About Me</a>
+      </nav>
+      <p class="font-label text-label-sm text-light-on-surface-variant">© 2026 Nilshree · All rights reserved</p>
+    </div>
+  </footer>
 
-
+  <script>
+    (function () {
+      const toggle = document.getElementById('mobile-menu-toggle');
+      const drawer = document.getElementById('mobile-nav-drawer');
+      if (toggle && drawer) {
+        toggle.addEventListener('click', function () {
+          const isHidden = drawer.hasAttribute('hidden');
+          if (isHidden) { drawer.removeAttribute('hidden'); toggle.setAttribute('aria-expanded', 'true'); }
+          else { drawer.setAttribute('hidden', ''); toggle.setAttribute('aria-expanded', 'false'); }
+        });
+      }
+      window.switchReviewTab = function (tab) {
+        const pRec = document.getElementById('panel-received');
+        const pWri = document.getElementById('panel-written');
+        const tRec = document.getElementById('tab-received');
+        const tWri = document.getElementById('tab-written');
+        const activeCls = 'px-5 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change';
+        const idleCls = 'px-5 py-2.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change';
+        if (tab === 'written') {
+          pRec.setAttribute('hidden', '');
+          pWri.removeAttribute('hidden');
+          tWri.className = activeCls;
+          tRec.className = idleCls;
+        } else {
+          pWri.setAttribute('hidden', '');
+          pRec.removeAttribute('hidden');
+          tRec.className = activeCls;
+          tWri.className = idleCls;
+        }
+      };
+    })();
+  </script>
 </body>
-
-
-<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/3.6.0/mdb.min.js"></script>
-
 </html>

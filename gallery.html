@@ -1,272 +1,493 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- Font Awesome -->
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css" rel="stylesheet" />
-
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/css/bootstrap.min.css">
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap" rel="stylesheet" />
-  <!-- MDB -->
-  <link href="https://unpkg.com/tailwindcss@^1.0/dist/tailwind.min.css" rel="stylesheet">
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/3.6.0/mdb.min.css" rel="stylesheet" />
-  <link href="style.css" rel="stylesheet" />
-  <!-- <link href="miles.css" rel="stylesheet" /> -->
-  <link rel="icon" href="as1.png" type="image/icon type">
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" rel="stylesheet" />
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"
-    rel="stylesheet" />
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
-  <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"
-    integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo"
-    crossorigin="anonymous"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"
-    integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49"
-    crossorigin="anonymous"></script>
-  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js"
-    integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy"
-    crossorigin="anonymous"></script>
-  <title>Gallery</title>
-
+  <title>Gallery — Love At First Write by Nilshree</title>
+    <meta name="description" content="Artworks, sketches, and creative moments collected between chapters.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Gallery — Love At First Write by Nilshree">
+  <meta property="og:description" content="Artworks, sketches, and creative moments collected between chapters.">
+  <meta property="og:image" content="https://loveatfirstwrite.in/Event1.jpg">
+  <link rel="icon" href="as1.png" type="image/png">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C88A78',
+        'light-primary': '#883B29',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#A6523E',
+        'light-secondary': '#7F5449',
+        'light-surface': '#FFF8F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0ED',
+        'light-surface-container': '#FBEAE7',
+        'light-on-surface': '#221A18',
+        'light-on-surface-variant': '#55433E',
+        'light-outline-variant': '#DBC1BB',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', fontWeight: '500' }],
+        'body-lg': ['18px', { lineHeight: '28px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: { 'state-change': '150ms', 'surface-enter': '280ms' },
+    },
+  },
+};
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,500;0,600;1,400;1,500&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
   <style>
-    .card-title{
-      font-family: 'Bellefair', serif;
-            text-transform: uppercase; 
-            text-align: center;
-            font-weight: 700;
-            font-size: 30px;
-    }
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; vertical-align: middle; }
+    [hidden] { display: none !important; }
   </style>
 </head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-screen flex flex-col antialiased">
 
-<body>
-  <!-- Navbar -->
-  <div class="titlebar">
-    <h1 style="font-size: 3.3rem;">Love At First Write</h1>
-    <p id="live">Live - Scribble - Thrive</p>
-
-  </div>
-  <nav class="navbar navbar-expand-lg navbar-light bg-light">
-    <!-- Container wrapper -->
-    <div class="container-fluid">
-      <!-- Toggle button -->
-      <button class="navbar-toggler" type="button" data-mdb-toggle="collapse" data-mdb-target="#navbarSupportedContent"
-        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-        <i class="fas fa-bars"></i>
-      </button>
-
-      <!-- Collapsible wrapper -->
-      <div class="collapse navbar-collapse" id="navbarSupportedContent">
-        <!-- Navbar brand -->
-
-        <!-- Left links -->
-        <ul class="navbar-nav me-auto mb-2 mb-lg-0 ">
-          <li class="nav-item">
-            <a class="nav-link" href="index.html">Home</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="books.html">Books</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="blog.html">Blogs</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="review.html">Reviews</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="gallery.html">Gallery</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="Featured.html">Featured</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="Stories-by-nilshree.html">Stories&nbsp;<span class="badge bg-dark"
-                style="font-size: 12px; background-color: #ea7957!important;">New</span></a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="about.html">About me</a>
-          </li>
-        </ul>
-        <!-- Left links -->
-      </div>
-
-
-      <!-- Collapsible wrapper -->
-
-
-      <!-- Right elements -->
-      <div class="d-flex align-items-center">
-
-        <!-- Icon -->
-
-        <a class="text-reset me-3" href="https://www.facebook.com/NilshreeScribbles/">
-          <i class="fab fa-facebook-f"></i>
+  <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-2.5 group shrink-0">
+        <img src="loveatfirstwritelogo.png" alt="Love At First Write" class="h-12 w-auto object-contain">
+      </a>
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-6">
+        <a href="index.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary pb-1 transition-colors duration-state-change">Home</a>
+        <a href="books.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary pb-1 transition-colors duration-state-change">Books</a>
+        <a href="blog.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary pb-1 transition-colors duration-state-change">Blog</a>
+        <a href="Stories-by-nilshree.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary pb-1 transition-colors duration-state-change">Stories</a>
+        <a href="gallery.html" aria-current="page" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary pb-1 transition-colors duration-state-change">Gallery</a>
+        <a href="review.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary pb-1 transition-colors duration-state-change">Reviews</a>
+        <a href="Featured.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary pb-1 transition-colors duration-state-change">Featured</a>
+        <a href="about.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary pb-1 transition-colors duration-state-change">About Me</a>
+      </nav>
+      <div class="flex items-center gap-3 shrink-0">
+        <a href="about.html" class="hidden sm:inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+          <span class="font-label text-label-lg">Read My Story</span>
         </a>
-
-
-        <!-- Notifications -->
-
+        <button id="mobile-menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface">
+          <span class="material-symbols-outlined text-[20px]">menu</span>
+        </button>
       </div>
-      <!-- Right elements -->
     </div>
-    <!-- Container wrapper -->
-  </nav>
-  <!-- Navbar -->
-  <!-- <h3 style="text-align: center; margin-top: 30px; font-family: 'Bellefair', serif; font-size: 40px; text-transform: uppercase;">Amazon's Best Seller</h3>
-  <div class="gallery">
-    <div class="sideImages">
-      <img src="hot5.jpg" alt="pic" height="700px" />
-      <img src="hot1.jpeg" alt="pic" />
-      <img src="hot2.jpeg" alt="pic" />
-      <img src="hot3.jpeg" alt="pic" />
-      <img src="hot4.jpeg" alt="pic" />
+    <div id="mobile-nav-drawer" hidden class="lg:hidden border-t border-light-outline-variant bg-light-surface-container-low px-6 py-5">
+      <nav aria-label="Mobile navigation" class="flex flex-col gap-3">
+        <a href="index.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1.5">Home</a>
+        <a href="books.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1.5">Books</a>
+        <a href="blog.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1.5">Blog</a>
+        <a href="Stories-by-nilshree.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1.5">Stories</a>
+        <a href="gallery.html" aria-current="page" class="font-label text-label-lg text-light-primary py-1.5">Gallery</a>
+        <a href="review.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1.5">Reviews</a>
+        <a href="Featured.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1.5">Featured</a>
+        <a href="about.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1.5">About Me</a>
+      </nav>
     </div>
-    <div class="imageZoom"></div>
-  </div> -->
+  </header>
 
-  <div class="container mt-5 "  style="height: 550px;">
-    <div class="row mt-5">
-      <div class="col-sm-4 col-12">
-        <div class="card1" style="border: 10px solid rgb(204, 203, 203); border-radius: 10px;">
-          <div class="card-body">
-            <h5 class="card-title" >Events</h5>
-            <p class="card-text">Because presence is more than just being there..!</p>
-            <a href="EventsByNilshree.html" class="btn btn-info">Watch More</a>
-          </div>
-        </div>
+  <main class="flex-1 max-w-6xl mx-auto w-full px-6 py-12 md:py-16">
+    <div class="max-w-2xl flex flex-col gap-3 mb-12">
+      <span class="font-label text-label-md text-light-primary uppercase tracking-widest">Visual Notes</span>
+      <h1 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance">Gallery</h1>
+      <p class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+        Artworks, sketches, and creative moments collected between chapters.
+      </p>
+    </div>
+
+        <div class="flex flex-wrap items-center gap-2 pb-8 mb-8 border-b border-light-outline-variant" role="group" aria-label="Filter gallery by category">
+      <button type="button" data-filter="All" aria-pressed="true" class="gallery-pill px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change">All</button>
+      <button type="button" data-filter="Events" aria-pressed="false" class="gallery-pill px-4 py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">Events</button>
+      <button type="button" data-filter="Milestones" aria-pressed="false" class="gallery-pill px-4 py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">Milestones</button>
+      <button type="button" data-filter="Artwork" aria-pressed="false" class="gallery-pill px-4 py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">Artwork</button>
+    </div>
+
+    <div id="gallery-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <figure data-category="Events" class="gallery-item group relative overflow-hidden rounded-xl border border-light-outline-variant bg-light-surface-container-lowest">
+        <img src="Event1.jpg" alt="Events 1" loading="lazy" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter group-hover:scale-105">
+        <figcaption class="p-4 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-3">
+          <p class="font-headline text-headline-sm text-light-on-surface">Events</p>
+          <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-sm shrink-0">Events</span>
+        </figcaption>
+      </figure>
+      <figure data-category="Events" class="gallery-item group relative overflow-hidden rounded-xl border border-light-outline-variant bg-light-surface-container-lowest">
+        <img src="Event2.jpg" alt="Events 2" loading="lazy" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter group-hover:scale-105">
+        <figcaption class="p-4 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-3">
+          <p class="font-headline text-headline-sm text-light-on-surface">Events</p>
+          <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-sm shrink-0">Events</span>
+        </figcaption>
+      </figure>
+      <figure data-category="Events" class="gallery-item group relative overflow-hidden rounded-xl border border-light-outline-variant bg-light-surface-container-lowest">
+        <img src="Event3.jpg" alt="Events 3" loading="lazy" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter group-hover:scale-105">
+        <figcaption class="p-4 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-3">
+          <p class="font-headline text-headline-sm text-light-on-surface">Events</p>
+          <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-sm shrink-0">Events</span>
+        </figcaption>
+      </figure>
+      <figure data-category="Events" class="gallery-item group relative overflow-hidden rounded-xl border border-light-outline-variant bg-light-surface-container-lowest">
+        <img src="Event4.jpg" alt="Events 4" loading="lazy" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter group-hover:scale-105">
+        <figcaption class="p-4 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-3">
+          <p class="font-headline text-headline-sm text-light-on-surface">Events</p>
+          <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-sm shrink-0">Events</span>
+        </figcaption>
+      </figure>
+      <figure data-category="Events" class="gallery-item group relative overflow-hidden rounded-xl border border-light-outline-variant bg-light-surface-container-lowest">
+        <img src="Event5.jpg" alt="Events 5" loading="lazy" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter group-hover:scale-105">
+        <figcaption class="p-4 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-3">
+          <p class="font-headline text-headline-sm text-light-on-surface">Events</p>
+          <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-sm shrink-0">Events</span>
+        </figcaption>
+      </figure>
+      <figure data-category="Events" class="gallery-item group relative overflow-hidden rounded-xl border border-light-outline-variant bg-light-surface-container-lowest">
+        <img src="Event6.jpg" alt="Events 6" loading="lazy" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter group-hover:scale-105">
+        <figcaption class="p-4 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-3">
+          <p class="font-headline text-headline-sm text-light-on-surface">Events</p>
+          <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-sm shrink-0">Events</span>
+        </figcaption>
+      </figure>
+      <figure data-category="Events" class="gallery-item group relative overflow-hidden rounded-xl border border-light-outline-variant bg-light-surface-container-lowest">
+        <img src="Event7.jpg" alt="Events 7" loading="lazy" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter group-hover:scale-105">
+        <figcaption class="p-4 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-3">
+          <p class="font-headline text-headline-sm text-light-on-surface">Events</p>
+          <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-sm shrink-0">Events</span>
+        </figcaption>
+      </figure>
+      <figure data-category="Milestones" class="gallery-item group relative overflow-hidden rounded-xl border border-light-outline-variant bg-light-surface-container-lowest">
+        <img src="hot5.jpg" alt="Milestones 7" loading="lazy" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter group-hover:scale-105">
+        <figcaption class="p-4 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-3">
+          <p class="font-headline text-headline-sm text-light-on-surface">Milestones</p>
+          <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-sm shrink-0">Milestones</span>
+        </figcaption>
+      </figure>
+      <figure data-category="Milestones" class="gallery-item group relative overflow-hidden rounded-xl border border-light-outline-variant bg-light-surface-container-lowest">
+        <img src="Mile1.jpg" alt="Milestones 8" loading="lazy" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter group-hover:scale-105">
+        <figcaption class="p-4 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-3">
+          <p class="font-headline text-headline-sm text-light-on-surface">Milestones</p>
+          <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-sm shrink-0">Milestones</span>
+        </figcaption>
+      </figure>
+      <figure data-category="Milestones" class="gallery-item group relative overflow-hidden rounded-xl border border-light-outline-variant bg-light-surface-container-lowest">
+        <img src="Mile2.jpg" alt="Milestones 9" loading="lazy" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter group-hover:scale-105">
+        <figcaption class="p-4 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-3">
+          <p class="font-headline text-headline-sm text-light-on-surface">Milestones</p>
+          <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-sm shrink-0">Milestones</span>
+        </figcaption>
+      </figure>
+      <figure data-category="Milestones" class="gallery-item group relative overflow-hidden rounded-xl border border-light-outline-variant bg-light-surface-container-lowest">
+        <img src="Mile3.jpg" alt="Milestones 10" loading="lazy" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter group-hover:scale-105">
+        <figcaption class="p-4 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-3">
+          <p class="font-headline text-headline-sm text-light-on-surface">Milestones</p>
+          <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-sm shrink-0">Milestones</span>
+        </figcaption>
+      </figure>
+      <figure data-category="Milestones" class="gallery-item group relative overflow-hidden rounded-xl border border-light-outline-variant bg-light-surface-container-lowest">
+        <img src="Mile4.jpg" alt="Milestones 11" loading="lazy" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter group-hover:scale-105">
+        <figcaption class="p-4 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-3">
+          <p class="font-headline text-headline-sm text-light-on-surface">Milestones</p>
+          <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-sm shrink-0">Milestones</span>
+        </figcaption>
+      </figure>
+      <figure data-category="Milestones" class="gallery-item group relative overflow-hidden rounded-xl border border-light-outline-variant bg-light-surface-container-lowest">
+        <img src="hot1.jpeg" alt="Milestones 12" loading="lazy" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter group-hover:scale-105">
+        <figcaption class="p-4 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-3">
+          <p class="font-headline text-headline-sm text-light-on-surface">Milestones</p>
+          <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-sm shrink-0">Milestones</span>
+        </figcaption>
+      </figure>
+      <figure data-category="Milestones" class="gallery-item group relative overflow-hidden rounded-xl border border-light-outline-variant bg-light-surface-container-lowest">
+        <img src="hot2.jpeg" alt="Milestones 13" loading="lazy" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter group-hover:scale-105">
+        <figcaption class="p-4 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-3">
+          <p class="font-headline text-headline-sm text-light-on-surface">Milestones</p>
+          <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-sm shrink-0">Milestones</span>
+        </figcaption>
+      </figure>
+      <figure data-category="Milestones" class="gallery-item group relative overflow-hidden rounded-xl border border-light-outline-variant bg-light-surface-container-lowest">
+        <img src="hot3.jpeg" alt="Milestones 14" loading="lazy" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter group-hover:scale-105">
+        <figcaption class="p-4 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-3">
+          <p class="font-headline text-headline-sm text-light-on-surface">Milestones</p>
+          <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-sm shrink-0">Milestones</span>
+        </figcaption>
+      </figure>
+      <figure data-category="Milestones" class="gallery-item group relative overflow-hidden rounded-xl border border-light-outline-variant bg-light-surface-container-lowest">
+        <img src="hot4.jpeg" alt="Milestones 15" loading="lazy" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter group-hover:scale-105">
+        <figcaption class="p-4 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-3">
+          <p class="font-headline text-headline-sm text-light-on-surface">Milestones</p>
+          <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-sm shrink-0">Milestones</span>
+        </figcaption>
+      </figure>
+      <figure data-category="Artwork" class="gallery-item group relative overflow-hidden rounded-xl border border-light-outline-variant bg-light-surface-container-lowest">
+        <img src="Art1.png" alt="Artwork 16" loading="lazy" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter group-hover:scale-105">
+        <figcaption class="p-4 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-3">
+          <p class="font-headline text-headline-sm text-light-on-surface">Artwork</p>
+          <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-sm shrink-0">Artwork</span>
+        </figcaption>
+      </figure>
+      <figure data-category="Artwork" class="gallery-item group relative overflow-hidden rounded-xl border border-light-outline-variant bg-light-surface-container-lowest">
+        <img src="Art10.jpg" alt="Artwork 17" loading="lazy" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter group-hover:scale-105">
+        <figcaption class="p-4 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-3">
+          <p class="font-headline text-headline-sm text-light-on-surface">Artwork</p>
+          <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-sm shrink-0">Artwork</span>
+        </figcaption>
+      </figure>
+      <figure data-category="Artwork" class="gallery-item group relative overflow-hidden rounded-xl border border-light-outline-variant bg-light-surface-container-lowest">
+        <img src="Art11.jpg" alt="Artwork 18" loading="lazy" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter group-hover:scale-105">
+        <figcaption class="p-4 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-3">
+          <p class="font-headline text-headline-sm text-light-on-surface">Artwork</p>
+          <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-sm shrink-0">Artwork</span>
+        </figcaption>
+      </figure>
+      <figure data-category="Artwork" class="gallery-item group relative overflow-hidden rounded-xl border border-light-outline-variant bg-light-surface-container-lowest">
+        <img src="Art12.jpg" alt="Artwork 19" loading="lazy" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter group-hover:scale-105">
+        <figcaption class="p-4 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-3">
+          <p class="font-headline text-headline-sm text-light-on-surface">Artwork</p>
+          <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-sm shrink-0">Artwork</span>
+        </figcaption>
+      </figure>
+      <figure data-category="Artwork" class="gallery-item group relative overflow-hidden rounded-xl border border-light-outline-variant bg-light-surface-container-lowest">
+        <img src="Art13.jpg" alt="Artwork 20" loading="lazy" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter group-hover:scale-105">
+        <figcaption class="p-4 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-3">
+          <p class="font-headline text-headline-sm text-light-on-surface">Artwork</p>
+          <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-sm shrink-0">Artwork</span>
+        </figcaption>
+      </figure>
+      <figure data-category="Artwork" class="gallery-item group relative overflow-hidden rounded-xl border border-light-outline-variant bg-light-surface-container-lowest">
+        <img src="Art14.jpg" alt="Artwork 21" loading="lazy" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter group-hover:scale-105">
+        <figcaption class="p-4 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-3">
+          <p class="font-headline text-headline-sm text-light-on-surface">Artwork</p>
+          <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-sm shrink-0">Artwork</span>
+        </figcaption>
+      </figure>
+      <figure data-category="Artwork" class="gallery-item group relative overflow-hidden rounded-xl border border-light-outline-variant bg-light-surface-container-lowest">
+        <img src="Art15.jpg" alt="Artwork 22" loading="lazy" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter group-hover:scale-105">
+        <figcaption class="p-4 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-3">
+          <p class="font-headline text-headline-sm text-light-on-surface">Artwork</p>
+          <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-sm shrink-0">Artwork</span>
+        </figcaption>
+      </figure>
+      <figure data-category="Artwork" class="gallery-item group relative overflow-hidden rounded-xl border border-light-outline-variant bg-light-surface-container-lowest">
+        <img src="Art16.png" alt="Artwork 23" loading="lazy" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter group-hover:scale-105">
+        <figcaption class="p-4 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-3">
+          <p class="font-headline text-headline-sm text-light-on-surface">Artwork</p>
+          <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-sm shrink-0">Artwork</span>
+        </figcaption>
+      </figure>
+      <figure data-category="Artwork" class="gallery-item group relative overflow-hidden rounded-xl border border-light-outline-variant bg-light-surface-container-lowest">
+        <img src="Art17.png" alt="Artwork 24" loading="lazy" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter group-hover:scale-105">
+        <figcaption class="p-4 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-3">
+          <p class="font-headline text-headline-sm text-light-on-surface">Artwork</p>
+          <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-sm shrink-0">Artwork</span>
+        </figcaption>
+      </figure>
+      <figure data-category="Artwork" class="gallery-item group relative overflow-hidden rounded-xl border border-light-outline-variant bg-light-surface-container-lowest">
+        <img src="Art2.png" alt="Artwork 25" loading="lazy" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter group-hover:scale-105">
+        <figcaption class="p-4 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-3">
+          <p class="font-headline text-headline-sm text-light-on-surface">Artwork</p>
+          <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-sm shrink-0">Artwork</span>
+        </figcaption>
+      </figure>
+      <figure data-category="Artwork" class="gallery-item group relative overflow-hidden rounded-xl border border-light-outline-variant bg-light-surface-container-lowest">
+        <img src="Art3.jpg" alt="Artwork 26" loading="lazy" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter group-hover:scale-105">
+        <figcaption class="p-4 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-3">
+          <p class="font-headline text-headline-sm text-light-on-surface">Artwork</p>
+          <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-sm shrink-0">Artwork</span>
+        </figcaption>
+      </figure>
+      <figure data-category="Artwork" class="gallery-item group relative overflow-hidden rounded-xl border border-light-outline-variant bg-light-surface-container-lowest">
+        <img src="Art4.jpg" alt="Artwork 27" loading="lazy" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter group-hover:scale-105">
+        <figcaption class="p-4 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-3">
+          <p class="font-headline text-headline-sm text-light-on-surface">Artwork</p>
+          <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-sm shrink-0">Artwork</span>
+        </figcaption>
+      </figure>
+      <figure data-category="Artwork" class="gallery-item group relative overflow-hidden rounded-xl border border-light-outline-variant bg-light-surface-container-lowest">
+        <img src="Art5.jpg" alt="Artwork 28" loading="lazy" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter group-hover:scale-105">
+        <figcaption class="p-4 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-3">
+          <p class="font-headline text-headline-sm text-light-on-surface">Artwork</p>
+          <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-sm shrink-0">Artwork</span>
+        </figcaption>
+      </figure>
+      <figure data-category="Artwork" class="gallery-item group relative overflow-hidden rounded-xl border border-light-outline-variant bg-light-surface-container-lowest">
+        <img src="Art6.jpg" alt="Artwork 29" loading="lazy" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter group-hover:scale-105">
+        <figcaption class="p-4 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-3">
+          <p class="font-headline text-headline-sm text-light-on-surface">Artwork</p>
+          <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-sm shrink-0">Artwork</span>
+        </figcaption>
+      </figure>
+      <figure data-category="Artwork" class="gallery-item group relative overflow-hidden rounded-xl border border-light-outline-variant bg-light-surface-container-lowest">
+        <img src="Art7.jpg" alt="Artwork 30" loading="lazy" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter group-hover:scale-105">
+        <figcaption class="p-4 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-3">
+          <p class="font-headline text-headline-sm text-light-on-surface">Artwork</p>
+          <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-sm shrink-0">Artwork</span>
+        </figcaption>
+      </figure>
+      <figure data-category="Artwork" class="gallery-item group relative overflow-hidden rounded-xl border border-light-outline-variant bg-light-surface-container-lowest">
+        <img src="Art8.jpg" alt="Artwork 31" loading="lazy" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter group-hover:scale-105">
+        <figcaption class="p-4 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-3">
+          <p class="font-headline text-headline-sm text-light-on-surface">Artwork</p>
+          <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-sm shrink-0">Artwork</span>
+        </figcaption>
+      </figure>
+      <figure data-category="Artwork" class="gallery-item group relative overflow-hidden rounded-xl border border-light-outline-variant bg-light-surface-container-lowest">
+        <img src="Art9.jpg" alt="Artwork 32" loading="lazy" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter group-hover:scale-105">
+        <figcaption class="p-4 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-3">
+          <p class="font-headline text-headline-sm text-light-on-surface">Artwork</p>
+          <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-sm shrink-0">Artwork</span>
+        </figcaption>
+      </figure>
+    </div>
+  </main>
+
+  <!-- Gallery Lightbox Modal -->
+  <div id="gallery-modal" hidden class="fixed inset-0 z-50 bg-light-on-surface/80 flex items-center justify-center p-4 sm:p-6" onclick="closeGalleryModal()">
+    <div class="relative bg-light-surface-container-lowest border border-light-outline-variant rounded-xl max-w-4xl w-full p-4 sm:p-6 flex flex-col gap-4 shadow-2xl" onclick="event.stopPropagation()">
+      <div class="flex items-center justify-between gap-4">
+        <span id="modal-cat" class="px-3 py-1 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md">Gallery</span>
+        <button type="button" onclick="closeGalleryModal()" aria-label="Close modal" class="w-9 h-9 rounded-full border border-light-outline-variant inline-flex items-center justify-center text-light-on-surface hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-[18px]">close</span>
+        </button>
       </div>
-      <div class="col-sm-4 col-12">
-        <div class="card1" style="border: 10px solid rgb(204, 203, 203);  border-radius: 10px;">
-          <div class="card-body">
-            <h5 class="card-title">Milestones</h5>
-            <p class="card-text">Because celebration of success is mandatory..!</p>
-            <a href="Milestones.html" class="btn btn-info">Watch More</a>
-          </div>
-        </div>
+      <div class="relative flex items-center justify-center bg-light-surface-container-low rounded-lg overflow-hidden">
+        <img id="modal-img" src="" alt="" class="max-h-[70vh] w-auto object-contain">
       </div>
-      <div class="col-sm-4 col-12">
-        <div class="card1" style="border: 10px solid rgb(204, 203, 203);  border-radius: 10px;">
-          <div class="card-body">
-            <h5 class="card-title">Artwork</h5>
-            <p class="card-text">Because indulging in art is like detox..!</p>
-            <a href="Artwork.html" class="btn btn-info">Watch More</a>
-          </div>
-        </div>
+      <div class="flex items-center justify-between gap-4 pt-1">
+        <button type="button" onclick="prevGalleryImg()" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:border-light-primary hover:text-light-primary font-label text-label-md transition-colors">
+          <span class="material-symbols-outlined text-[18px]">arrow_back</span>
+          <span>Previous</span>
+        </button>
+        <span id="modal-counter" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">1 / 1</span>
+        <button type="button" onclick="nextGalleryImg()" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-md transition-colors">
+          <span>Next</span>
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </button>
       </div>
     </div>
   </div>
-  <br><br>
 
-
-
-  <div class="footer">
-    <div class="container">
-      <div class="row">
-        <div class="col-md-4 col-xs-12">
-          <div class="first">
-            <h4>My Skills</h4>
-            <p> Writing</p>
-            <p> Singing</p>
-            <p> Drawing</p>
-
-          </div>
-        </div>
-
-        <div class="col-md-4 col-xs-12">
-          <div class="second">
-            <h4> Navigate</h4>
-            <ul>
-              <li><a href="index.html">Home</a></li>
-              <li><a href="Books">Books</a></li>
-              <li><a href="review.html">Reviews</a></li>
-              <li><a href="about.html">About</a></li>
-
-            </ul>
-          </div>
-        </div>
-
-        <div class="col-md-4 col-xs-12">
-          <div class="third">
-            <h4> Contact</h4>
-            <ul>
-              <li>Nilshree Damani Yelulkar </li>
-
-
-
-              <li><i class="far fa-envelope"></i> dnilshree@yahoo.com</li>
-
-
-
-              <li><i class="fas fa-map-marker-alt"></i> Pune, Maharashtra </li>
-            </ul>
-          </div>
-        </div>
+  <footer class="bg-light-surface-container-low border-t border-light-outline-variant mt-auto">
+    <div class="max-w-6xl mx-auto px-6 py-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+      <div class="flex flex-col gap-2">
+        <a href="index.html" class="inline-flex items-center">
+          <img src="loveatfirstwritelogo.png" alt="Love At First Write" class="h-12 w-auto object-contain">
+        </a>
+        <p class="font-body text-body-sm text-light-on-surface-variant">Stories, essays, and quiet letters by Nilshree Damani Yelulkar.</p>
       </div>
+      <nav aria-label="Footer navigation" class="flex flex-wrap items-center gap-x-6 gap-y-2">
+        <a href="index.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Home</a>
+        <a href="books.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Books</a>
+        <a href="blog.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Blog</a>
+        <a href="Stories-by-nilshree.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Stories</a>
+        <a href="gallery.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Gallery</a>
+        <a href="review.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Reviews</a>
+        <a href="Featured.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Featured</a>
+        <a href="about.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">About Me</a>
+      </nav>
+      <p class="font-label text-label-sm text-light-on-surface-variant">© 2026 Nilshree · All rights reserved</p>
     </div>
-    <div class="container">
-      <div class="row">
-        <div class="col-12">
-          <div class="line"></div>
-          <div class="second2">
-            <a href="https://www.facebook.com/NilshreeScribbles/" target="_blank"><i
-                class="fab fa-facebook-square fa-2x margin"></i></a>
+  </footer>
 
+  <script>
+    (function () {
+      const toggle = document.getElementById('mobile-menu-toggle');
+      const drawer = document.getElementById('mobile-nav-drawer');
+      if (toggle && drawer) {
+        toggle.addEventListener('click', function () {
+          const isHidden = drawer.hasAttribute('hidden');
+          if (isHidden) { drawer.removeAttribute('hidden'); toggle.setAttribute('aria-expanded', 'true'); }
+          else { drawer.setAttribute('hidden', ''); toggle.setAttribute('aria-expanded', 'false'); }
+        });
+      }
 
-          </div>
+      const pills = document.querySelectorAll(".gallery-pill");
+      const items = document.querySelectorAll(".gallery-item");
+      pills.forEach(function (pill) {
+        pill.addEventListener("click", function () {
+          const f = pill.getAttribute("data-filter");
+          pills.forEach(function (p) {
+            const active = p === pill;
+            p.setAttribute("aria-pressed", active ? "true" : "false");
+            p.className = active
+              ? "gallery-pill px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change"
+              : "gallery-pill px-4 py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change";
+          });
+          items.forEach(function (el) {
+            if (f === "All" || el.getAttribute("data-category") === f) el.removeAttribute("hidden");
+            else el.setAttribute("hidden", "");
+          });
+        });
+      });
 
-        </div>
-      </div>
-    </div>
-  </div>
-  <div class="text-center p-3" style="background: linear-gradient(
-    90deg, rgba(189,233,227,1) 0%, rgba(202,220,228,0.8998949921765581) 50%);  font-family: 'Bellefair', serif;
-  text-transform: uppercase; letter-spacing: 3px">
-    ©
-    <script>document.write(new Date().getFullYear())</script> Copyright:
-    <a class="text-dark" href="index.html">LoveAtFirstWrite</a>
-  </div>
+      items.forEach(function (el) {
+        el.classList.add('cursor-pointer');
+        el.addEventListener('click', function () {
+          openGalleryModal(el);
+        });
+      });
+
+      let visibleItems = [];
+      let currentIdx = 0;
+
+      function getVisibleItems() {
+        return Array.from(items).filter(function (el) {
+          return !el.hasAttribute('hidden');
+        });
+      }
+
+      window.openGalleryModal = function (el) {
+        visibleItems = getVisibleItems();
+        currentIdx = visibleItems.indexOf(el);
+        if (currentIdx === -1) currentIdx = 0;
+        updateModalView();
+        document.getElementById('gallery-modal').removeAttribute('hidden');
+      };
+
+      window.closeGalleryModal = function () {
+        document.getElementById('gallery-modal').setAttribute('hidden', '');
+      };
+
+      window.nextGalleryImg = function () {
+        if (!visibleItems.length) return;
+        currentIdx = (currentIdx + 1) % visibleItems.length;
+        updateModalView();
+      };
+
+      window.prevGalleryImg = function () {
+        if (!visibleItems.length) return;
+        currentIdx = (currentIdx - 1 + visibleItems.length) % visibleItems.length;
+        updateModalView();
+      };
+
+      function updateModalView() {
+        const el = visibleItems[currentIdx];
+        if (!el) return;
+        const img = el.querySelector('img');
+        document.getElementById('modal-img').src = img.src;
+        document.getElementById('modal-img').alt = img.alt;
+        document.getElementById('modal-cat').textContent = el.getAttribute('data-category') || 'Gallery';
+        document.getElementById('modal-counter').textContent = (currentIdx + 1) + ' / ' + visibleItems.length;
+      }
+
+      document.addEventListener('keydown', function (e) {
+        const modal = document.getElementById('gallery-modal');
+        if (modal.hasAttribute('hidden')) return;
+        if (e.key === 'Escape') closeGalleryModal();
+        if (e.key === 'ArrowRight') nextGalleryImg();
+        if (e.key === 'ArrowLeft') prevGalleryImg();
+      });
+
+    })();
+  </script>
 </body>
-<!-- MDB -->
-
-
-</html>
-<script>const sideImages = document.querySelectorAll('.sideImages img');
-  const wrapperImageZom = document.querySelector('.imageZoom');
-
-  document.addEventListener('DOMContentLoaded', () => {
-    wrapperImageZom.style.backgroundImage = `url(${sideImages[0].src})`;
-  });
-
-  sideImages.forEach((img) => {
-    img.addEventListener('click', () => {
-      wrapperImageZom.style.backgroundImage = `url(${img.src})`;
-    });
-  });
-
-  wrapperImageZom.addEventListener('mousemove', (e) => {
-    const clientRect = wrapperImageZom.getBoundingClientRect();
-    const posXZero = e.clientX - clientRect.left;
-    const posYZero = e.clientY - clientRect.top;
-    const posXMouse = Math.round(100 / (clientRect.width / posXZero));
-    const posYMouse = Math.round(100 / (clientRect.height / posYZero));
-
-    wrapperImageZom.style.backgroundSize = '250% 250%';
-    wrapperImageZom.style.backgroundPosition = `${posXMouse}% ${posYMouse}%`;
-  });
-
-  wrapperImageZom.addEventListener('mouseleave', () => {
-    wrapperImageZom.style.backgroundSize = '100% 100%';
-    wrapperImageZom.style.backgroundPosition = '100% 100%';
-  });
-</script>
-<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/3.6.0/mdb.min.js"></script>
-
-
-
-
 </html>
